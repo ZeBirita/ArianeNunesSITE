@@ -1,3 +1,7 @@
+.features > .feature {
+    text-decoration: none;
+}
+
 .feature__img--1 {
     background-image: url("../img/reike.jpg");
 }

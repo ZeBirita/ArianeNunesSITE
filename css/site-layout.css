@@ -1,3 +1,7 @@
+.capa__btn {
+    text-decoration: none;
+}
+
 @media only screen and (max-width: 620px) {
     .navbar .nav {
         grid-template-columns: repeat(5, minmax(0, 1fr));
