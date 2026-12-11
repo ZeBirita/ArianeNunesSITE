@@ -249,44 +249,102 @@
 
     </div>
 
-    <!-- Remova a classe gallery--novo-enquadramento para restaurar o enquadramento original. -->
-    <div class="gallery gallery--novo-enquadramento">
-        <figure class="gallery__item gallery__item--1">
-            <img src="img/gallery-1.jpg" alt="Maca preparada para atendimento na clínica" class="gallery__img">
-        </figure>
+    <section class="gallery-section" aria-label="Galeria da clínica">
+        <button class="gallery-trigger" type="button" aria-expanded="false" aria-controls="gallery-panel"
+            data-gallery-toggle>
+            <span class="gallery-trigger__collage" aria-hidden="true">
+                <img src="img/gallery-1.jpg" alt="" loading="lazy">
+                <img src="img/gallery-5.jpg" alt="" loading="lazy">
+                <img src="img/gallery-8.jpg" alt="" loading="lazy">
+            </span>
+            <span class="gallery-trigger__copy">
+                <span class="gallery-trigger__title">Conheça a nossa clínica</span>
+                <span class="gallery-trigger__description">Um espaço acolhedor dedicado ao seu bem-estar.</span>
+                <span class="gallery-trigger__action">Explorar galeria <span aria-hidden="true">·</span> 9 fotos</span>
+            </span>
+            <svg class="gallery-trigger__chevron" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="m6 9 6 6 6-6"></path>
+            </svg>
+        </button>
 
-        <figure class="gallery__item gallery__item--2">
-            <img src="img/gallery-2.jpg" alt="Detalhe de toalhas e pedras sobre a maca" class="gallery__img">
-        </figure>
+        <div class="gallery-panel" id="gallery-panel" aria-hidden="true" inert data-gallery-panel>
+            <div class="gallery-panel__inner">
+                <div class="gallery-panel__heading">
+                    <p class="gallery-panel__intro">Um olhar pelos detalhes e ambientes da Ariane Nunes.</p>
+                    <button class="gallery-close" type="button" data-gallery-close>
+                        Recolher galeria
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
 
-        <figure class="gallery__item gallery__item--3">
-            <img src="img/gallery-3.jpg" alt="Preparação de itens para um atendimento" class="gallery__img">
-        </figure>
+                <div class="gallery gallery--novo-enquadramento" data-gallery>
+                    <figure class="gallery__item gallery__item--1">
+                        <button class="gallery-photo" type="button" aria-label="Ampliar foto: Maca preparada para atendimento na clínica">
+                            <img src="img/gallery-1.jpg" alt="Maca preparada para atendimento na clínica" class="gallery__img" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="gallery__item gallery__item--2">
+                        <button class="gallery-photo" type="button" aria-label="Ampliar foto: Detalhe de toalhas e pedras sobre a maca">
+                            <img src="img/gallery-2.jpg" alt="Detalhe de toalhas e pedras sobre a maca" class="gallery__img" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="gallery__item gallery__item--3">
+                        <button class="gallery-photo" type="button" aria-label="Ampliar foto: Preparação de itens para um atendimento">
+                            <img src="img/gallery-3.jpg" alt="Preparação de itens para um atendimento" class="gallery__img" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="gallery__item gallery__item--4">
+                        <button class="gallery-photo" type="button" aria-label="Ampliar foto: Espaço de espera da clínica">
+                            <img src="img/gallery-4.jpg" alt="Espaço de espera da clínica" class="gallery__img" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="gallery__item gallery__item--5">
+                        <button class="gallery-photo" type="button" aria-label="Ampliar foto: Ambiente acolhedor com bebidas e decoração">
+                            <img src="img/gallery-5.jpg" alt="Ambiente acolhedor com bebidas e decoração" class="gallery__img" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="gallery__item gallery__item--6">
+                        <button class="gallery-photo" type="button" aria-label="Ampliar foto: Chá servido em uma mesa de apoio">
+                            <img src="img/gallery-6.jpg" alt="Chá servido em uma mesa de apoio" class="gallery__img" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="gallery__item gallery__item--7">
+                        <button class="gallery-photo" type="button" aria-label="Ampliar foto: Materiais organizados para os atendimentos">
+                            <img src="img/gallery-7.jpg" alt="Materiais organizados para os atendimentos" class="gallery__img" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="gallery__item gallery__item--8">
+                        <button class="gallery-photo" type="button" aria-label="Ampliar foto: Maca pronta para uma sessão de massagem">
+                            <img src="img/gallery-8.jpg" alt="Maca pronta para uma sessão de massagem" class="gallery__img" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="gallery__item gallery__item--9">
+                        <button class="gallery-photo" type="button" aria-label="Ampliar foto: Mensagem sobre cuidado escrita na palma da mão">
+                            <img src="img/gallery-9.jpg" alt="Mensagem sobre cuidado escrita na palma da mão" class="gallery__img" loading="lazy">
+                        </button>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <figure class="gallery__item gallery__item--4">
-            <img src="img/gallery-4.jpg" alt="Espaço de espera da clínica" class="gallery__img">
+    <dialog class="gallery-lightbox" aria-label="Foto ampliada" data-gallery-lightbox>
+        <button class="gallery-lightbox__close" type="button" aria-label="Fechar foto" data-lightbox-close>
+            <span aria-hidden="true">&times;</span>
+        </button>
+        <button class="gallery-lightbox__nav gallery-lightbox__nav--previous" type="button"
+            aria-label="Foto anterior" data-lightbox-previous>
+            <span aria-hidden="true">&lsaquo;</span>
+        </button>
+        <figure class="gallery-lightbox__figure">
+            <img class="gallery-lightbox__image" alt="" data-lightbox-image>
+            <figcaption class="gallery-lightbox__caption" data-lightbox-caption></figcaption>
         </figure>
-
-        <figure class="gallery__item gallery__item--5">
-            <img src="img/gallery-5.jpg" alt="Ambiente acolhedor com bebidas e decoração" class="gallery__img">
-        </figure>
-
-        <figure class="gallery__item gallery__item--6">
-            <img src="img/gallery-6.jpg" alt="Chá servido em uma mesa de apoio" class="gallery__img">
-        </figure>
-
-        <figure class="gallery__item gallery__item--7">
-            <img src="img/gallery-7.jpg" alt="Materiais organizados para os atendimentos" class="gallery__img">
-        </figure>
-
-        <figure class="gallery__item gallery__item--8">
-            <img src="img/gallery-8.jpg" alt="Maca pronta para uma sessão de massagem" class="gallery__img">
-        </figure>
-
-        <figure class="gallery__item gallery__item--9">
-            <img src="img/gallery-9.jpg" alt="Mensagem sobre cuidado escrita na palma da mão" class="gallery__img">
-        </figure>
-    </div>
+        <button class="gallery-lightbox__nav gallery-lightbox__nav--next" type="button"
+            aria-label="Próxima foto" data-lightbox-next>
+            <span aria-hidden="true">&rsaquo;</span>
+        </button>
+    </dialog>
 
     <div class="agendamento">
 
@@ -355,6 +413,7 @@
     </footer>
 
     <script src="js/functions.js"></script>
+    <script src="js/gallery.js"></script>
     <!-- <script src="js/popup.js"></script> -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>

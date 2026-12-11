@@ -2,6 +2,10 @@
     text-decoration: none;
 }
 
+.container-3 {
+    grid-template-rows: 72px 0;
+}
+
 @media only screen and (max-width: 620px) {
     html {
         font-size: 62.5%;
@@ -15,6 +19,10 @@
             [center-start] repeat(8, [col-start] minmax(0, 1fr) [col-end])
             [center-end] minmax(1.5rem, 1fr)
             [full-end];
+    }
+
+    .container-3 {
+        grid-template-rows: 68px 0;
     }
 
     .navbar {
@@ -180,7 +188,7 @@
 
     .agendamento {
         grid-template-columns: minmax(0, 1fr);
-        margin: 4rem 0 0;
+        margin: 2rem 0 0;
         padding: 2rem 1.5rem;
         grid-gap: 1rem;
     }
@@ -276,6 +284,10 @@
     fill: var(--gray-1);
 }
 
+.features {
+    margin: 3rem 0;
+}
+
 @media only screen and (max-width: 620px) and (prefers-reduced-motion: reduce) {
     .features .feature .feature__img::before,
     .features .feature:not(.feature--show-caption) .feature__img--caption,
@@ -285,6 +297,28 @@
 }
 
 @media only screen and (min-width: 621px) {
+    .agendamento {
+        margin: 3rem 0 2rem;
+        padding: 6rem;
+    }
+
+    .agendamento .p1 {
+        margin-top: 2rem;
+    }
+
+    .agendamento__ceo {
+        margin: 2rem 0;
+    }
+
+    .map {
+        margin-top: 0;
+        padding: 2.5rem 0;
+    }
+
+    .map__heading-2 {
+        margin-bottom: 3rem;
+    }
+
     .tratamentos__description {
         grid-template-columns: minmax(0, calc(40rem + 30px)) minmax(0, 1fr);
         grid-gap: 1.5rem;
