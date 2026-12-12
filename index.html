@@ -14,7 +14,10 @@
     <meta property="og:image:alt" content="Ariane Nunes em uma sala acolhedora de tratamentos">
     <meta property="og:locale" content="pt_PT">
     <meta name="twitter:card" content="summary_large_image">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/site-layout.css">
     <link rel="stylesheet" href="css/gallery-framing.css">
@@ -26,48 +29,55 @@
     <title>Clínica de Estética</title>
 </head>
 
-<body class="container">
-    <nav class="navbar">
-
-        <ul class="nav">
+<body>
+    <!-- SITE_NAV_START -->
+<a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+<nav class="navbar" aria-label="Navegação principal">
+    <ul class="nav" id="primary-navigation">
+        <li class="nav__brand">
             <a class="navbar__logo" href="index.html" aria-label="Ir para a página inicial">
-                <img src="img/ArianeLOGOsemfundo.png" alt="Logo clinica" class="navbar__img navbar__section">
+                <img src="img/ArianeLOGOsemfundo.png" alt="Logo Ariane Nunes"
+                    class="navbar__img navbar__section" width="774" height="232">
             </a>
-            <li class="nav__item nav__item--1">
-                <a class="nav__link" href="#">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-home"></use>
-                    </svg>
-                    Início
-                </a>
-            </li>
-            <li class="nav__item nav__item--2">
-                <a class="nav__link" href="tratamentos.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-lab"></use>
-                    </svg>
-                    Tratamentos
-                </a>
-            </li>
-            <li class="nav__item nav__item--3">
-                <a class="nav__link" href="fale-conosco.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-clipboard"></use>
-                    </svg>
-                    Fale Conosco
-                </a>
-            </li>
+        </li>
+        <li class="nav__item nav__item--1">
+            <a class="nav__link" href="index.html" aria-current="page">
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-home"></use>
+                </svg>
+                Início
+            </a>
+        </li>
+        <li class="nav__item nav__item--2">
+            <a class="nav__link" href="tratamentos.html" >
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-lab"></use>
+                </svg>
+                Tratamentos
+            </a>
+        </li>
+        <li class="nav__item nav__item--3">
+            <a class="nav__link" href="fale-conosco.html" >
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-clipboard"></use>
+                </svg>
+                Fale Conosco
+            </a>
+        </li>
+        <li class="nav__item nav__item--4">
+            <button class="nav__link" id="menu-event" type="button" aria-label="Abrir menu"
+                aria-controls="primary-navigation" aria-expanded="false">
+                <svg class="nav__svg nav__svg--menu" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-menu"></use>
+                </svg>
+            </button>
+        </li>
+    </ul>
+</nav>
 
-            <li class="nav__item nav__item--4">
-                <a class="nav__link" id="menu-event">
-                    <svg class="nav__svg nav__svg--menu">
-                        <use xlink:href="img/symbol-defs.svg#icon-menu"></use>
-                    </svg>
-                </a>
-            </li>
-        </ul>
-    </nav>
+<!-- SITE_NAV_END -->
 
+    <main class="container" id="main-content">
     <header class="capa">
         <h1 class="heading-1 capa__h1">Perfil Prime <span class="span-red">Estética</span></h1>
         <h2 class="heading-2 capa__h2">O melhor tratamento da sua vida</h2>
@@ -77,7 +87,7 @@
 
     <section class="popup">
         <div class="popup__content">
-            <h1 class="popup__heading">Estamos Com Promoções</h1>
+            <h2 class="popup__heading">Estamos Com Promoções</h2>
             <span class="descontos">20% OFF</span>
             <a class="btn-link popup__content--btn" href="#">Clique Aqui e Saiba Mais !!!</a>
             </p>
@@ -92,157 +102,75 @@
 
     <div data-aos="fade-right" data-aos-duration="1000" class="features">
         <a class="feature" href="reike.html">
-
             <div class="feature__img feature__img--1">
-
-                <div class="feature__img--caption">
-                    REIKE
-                </div>
-
+                <div class="feature__img--caption">REIKE</div>
             </div>
-
-
         </a>
 
         <a class="feature" href="drenagem-linfatica.html">
-
             <div class="feature__img feature__img--2">
-
-                <div class="feature__img--caption">
-                    Drenagem Linfática
-                </div>
-
+                <div class="feature__img--caption">Drenagem Linfática</div>
             </div>
-
-
         </a>
 
         <a class="feature" href="massagem-relaxante.html">
-
             <div class="feature__img feature__img--3">
-
-                <div class="feature__img--caption">
-                    Massagem Relaxante
-                </div>
-
+                <div class="feature__img--caption">Massagem Relaxante</div>
             </div>
-
-
         </a>
 
         <a class="feature" href="massagem-desportiva.html">
-
             <div class="feature__img feature__img--4">
-
-                <div class="feature__img--caption">
-                    Massagem Desportiva
-                </div>
-
+                <div class="feature__img--caption">Massagem Desportiva</div>
             </div>
-
-
         </a>
 
         <a class="feature" href="massagem-modeladora.html">
-
             <div class="feature__img feature__img--5">
-
-                <div class="feature__img--caption">
-                    Massagem Modeladora
-                </div>
-
+                <div class="feature__img--caption">Massagem Modeladora</div>
             </div>
-
-
         </a>
 
         <a class="feature" href="massagem-pedras-quentes.html">
-
             <div class="feature__img feature__img--6">
-
-                <div class="feature__img--caption">
-                    Massagem com Pedras Quentes
-                </div>
-
+                <div class="feature__img--caption">Massagem com Pedras Quentes</div>
             </div>
-
-
         </a>
 
         <a class="feature" href="massagem-relaxante-vela-pes.html">
-
             <div class="feature__img feature__img--7">
-
-                <div class="feature__img--caption">
-                    Massagem Relaxante com Vela nos Pés
-                </div>
-
+                <div class="feature__img--caption">Massagem Relaxante com Vela nos Pés</div>
             </div>
-
-
         </a>
 
         <a class="feature" href="spa-dos-pes.html">
-
             <div class="feature__img feature__img--8">
-
-                <div class="feature__img--caption">
-                    SPA dos Pés
-                </div>
-
+                <div class="feature__img--caption">SPA dos Pés</div>
             </div>
-
-
         </a>
 
         <a class="feature" href="reflexologia.html">
-
             <div class="feature__img feature__img--9">
-
-                <div class="feature__img--caption">
-                    Reflexologia
-                </div>
-
+                <div class="feature__img--caption">Reflexologia</div>
             </div>
-
-
         </a>
 
         <a class="feature" href="hidratacao-argila-parafina.html">
-
             <div class="feature__img feature__img--10">
-
-                <div class="feature__img--caption">
-                    Hidratação com Argila e Parafina
-                </div>
-
+                <div class="feature__img--caption">Hidratação com Argila e Parafina</div>
             </div>
-
-
         </a>
 
         <a class="feature" href="taping.html">
-
             <div class="feature__img feature__img--11">
-
-                <div class="feature__img--caption">
-                    Taping
-                </div>
-
+                <div class="feature__img--caption">Taping</div>
             </div>
-
         </a>
 
         <a class="feature" href="depilacao-cera.html">
-
             <div class="feature__img feature__img--12">
-
-                <div class="feature__img--caption">
-                    Depilação a Cera
-                </div>
-
+                <div class="feature__img--caption">Depilação a Cera</div>
             </div>
-
         </a>
 
         <a href="tratamentos.html" class="btn-link features__btn">Confira o restante &rarr;</a>
@@ -253,9 +181,9 @@
         <button class="gallery-trigger" type="button" aria-expanded="false" aria-controls="gallery-panel"
             data-gallery-toggle>
             <span class="gallery-trigger__collage" aria-hidden="true">
-                <img src="img/gallery-1.jpg" alt="" loading="lazy">
-                <img src="img/gallery-5.jpg" alt="" loading="lazy">
-                <img src="img/gallery-8.jpg" alt="" loading="lazy">
+                <img src="img/gallery-1.jpg" alt="" loading="lazy" decoding="async" width="900" height="1600">
+                <img src="img/gallery-5.jpg" alt="" loading="lazy" decoding="async" width="1536" height="2048">
+                <img src="img/gallery-8.jpg" alt="" loading="lazy" decoding="async" width="1536" height="2048">
             </span>
             <span class="gallery-trigger__copy">
                 <span class="gallery-trigger__title">Conheça a nossa clínica</span>
@@ -280,47 +208,47 @@
                 <div class="gallery gallery--novo-enquadramento" data-gallery>
                     <figure class="gallery__item gallery__item--1">
                         <button class="gallery-photo" type="button" aria-label="Ampliar foto: Maca preparada para atendimento na clínica">
-                            <img src="img/gallery-1.jpg" alt="Maca preparada para atendimento na clínica" class="gallery__img" loading="lazy">
+                            <img src="img/gallery-1.jpg" alt="Maca preparada para atendimento na clínica" class="gallery__img" loading="lazy" decoding="async" width="900" height="1600">
                         </button>
                     </figure>
                     <figure class="gallery__item gallery__item--2">
                         <button class="gallery-photo" type="button" aria-label="Ampliar foto: Detalhe de toalhas e pedras sobre a maca">
-                            <img src="img/gallery-2.jpg" alt="Detalhe de toalhas e pedras sobre a maca" class="gallery__img" loading="lazy">
+                            <img src="img/gallery-2.jpg" alt="Detalhe de toalhas e pedras sobre a maca" class="gallery__img" loading="lazy" decoding="async" width="900" height="1600">
                         </button>
                     </figure>
                     <figure class="gallery__item gallery__item--3">
                         <button class="gallery-photo" type="button" aria-label="Ampliar foto: Preparação de itens para um atendimento">
-                            <img src="img/gallery-3.jpg" alt="Preparação de itens para um atendimento" class="gallery__img" loading="lazy">
+                            <img src="img/gallery-3.jpg" alt="Preparação de itens para um atendimento" class="gallery__img" loading="lazy" decoding="async" width="609" height="931">
                         </button>
                     </figure>
                     <figure class="gallery__item gallery__item--4">
                         <button class="gallery-photo" type="button" aria-label="Ampliar foto: Espaço de espera da clínica">
-                            <img src="img/gallery-4.jpg" alt="Espaço de espera da clínica" class="gallery__img" loading="lazy">
+                            <img src="img/gallery-4.jpg" alt="Espaço de espera da clínica" class="gallery__img" loading="lazy" decoding="async" width="1536" height="2048">
                         </button>
                     </figure>
                     <figure class="gallery__item gallery__item--5">
                         <button class="gallery-photo" type="button" aria-label="Ampliar foto: Ambiente acolhedor com bebidas e decoração">
-                            <img src="img/gallery-5.jpg" alt="Ambiente acolhedor com bebidas e decoração" class="gallery__img" loading="lazy">
+                            <img src="img/gallery-5.jpg" alt="Ambiente acolhedor com bebidas e decoração" class="gallery__img" loading="lazy" decoding="async" width="1536" height="2048">
                         </button>
                     </figure>
                     <figure class="gallery__item gallery__item--6">
                         <button class="gallery-photo" type="button" aria-label="Ampliar foto: Chá servido em uma mesa de apoio">
-                            <img src="img/gallery-6.jpg" alt="Chá servido em uma mesa de apoio" class="gallery__img" loading="lazy">
+                            <img src="img/gallery-6.jpg" alt="Chá servido em uma mesa de apoio" class="gallery__img" loading="lazy" decoding="async" width="1536" height="2048">
                         </button>
                     </figure>
                     <figure class="gallery__item gallery__item--7">
                         <button class="gallery-photo" type="button" aria-label="Ampliar foto: Materiais organizados para os atendimentos">
-                            <img src="img/gallery-7.jpg" alt="Materiais organizados para os atendimentos" class="gallery__img" loading="lazy">
+                            <img src="img/gallery-7.jpg" alt="Materiais organizados para os atendimentos" class="gallery__img" loading="lazy" decoding="async" width="1536" height="2048">
                         </button>
                     </figure>
                     <figure class="gallery__item gallery__item--8">
                         <button class="gallery-photo" type="button" aria-label="Ampliar foto: Maca pronta para uma sessão de massagem">
-                            <img src="img/gallery-8.jpg" alt="Maca pronta para uma sessão de massagem" class="gallery__img" loading="lazy">
+                            <img src="img/gallery-8.jpg" alt="Maca pronta para uma sessão de massagem" class="gallery__img" loading="lazy" decoding="async" width="1536" height="2048">
                         </button>
                     </figure>
                     <figure class="gallery__item gallery__item--9">
                         <button class="gallery-photo" type="button" aria-label="Ampliar foto: Mensagem sobre cuidado escrita na palma da mão">
-                            <img src="img/gallery-9.jpg" alt="Mensagem sobre cuidado escrita na palma da mão" class="gallery__img" loading="lazy">
+                            <img src="img/gallery-9.jpg" alt="Mensagem sobre cuidado escrita na palma da mão" class="gallery__img" loading="lazy" decoding="async" width="1200" height="1600">
                         </button>
                     </figure>
                 </div>
@@ -354,25 +282,27 @@
             <p class="agendamento__p p1">Unidade de Portimão</p>
 
             <div class="agendamento__info">
-                <div class="agendamento__contact">
-                    <svg class="agendamento__info--icons">
-                        <use xlink:href="img/symbol-defs.svg#icon-whatsapp"></use>
+                <a class="agendamento__contact agendamento__contact--whatsapp"
+                    href="https://wa.me/351910526079?text=Ol%C3%A1%21+Estou+vindo+do+site+e+gostaria+de+saber+mais+sobre+os+tratamentos." data-site-link="whatsapp-contact" target="_blank"
+                    rel="noopener noreferrer" aria-label="Falar pelo WhatsApp para saber sobre os tratamentos">
+                    <svg class="agendamento__info--icons" aria-hidden="true">
+                        <use xlink:href="img/site-icons.svg#icon-whatsapp"></use>
                     </svg>
-                    <h4 class="agendamento__info--h4">WhatsApp: + 351 910 526 079</h4>
-                </div>
+                    <h4 class="agendamento__info--h4">WhatsApp: <span data-site-value="whatsappDisplay">+ 351 910 526 079</span></h4>
+                </a>
                 <div class="agendamento__contact">
-                    <svg class="agendamento__info--icons">
-                        <use xlink:href="img/symbol-defs.svg#icon-location"></use>
+                    <svg class="agendamento__info--icons" aria-hidden="true">
+                        <use xlink:href="img/site-icons.svg#icon-location"></use>
                     </svg>
-                    <h4 class="agendamento__info--h4">Rua Sidonio Pais, Ed. São Francisco, Loja A, R/C</h4>
+                    <h4 class="agendamento__info--h4"><span data-site-value="address">Rua Sidonio Pais, Ed. São Francisco, Loja A, R/C</span></h4>
                 </div>
                 <a class="agendamento__contact agendamento__contact--instagram"
-                    href="https://www.instagram.com/ariane.aestetica/" target="_blank"
+                    href="https://www.instagram.com/ariane.aestetica/" data-site-link="instagram" target="_blank"
                     rel="noopener noreferrer" aria-label="Instagram de Ariane Nunes">
                     <svg class="agendamento__info--icons" aria-hidden="true">
-                        <use xlink:href="img/symbol-defs.svg#icon-instagram"></use>
+                        <use xlink:href="img/site-icons.svg#icon-instagram"></use>
                     </svg>
-                    <h4 class="agendamento__info--h4">Instagram: @ariane.aestetica</h4>
+                    <h4 class="agendamento__info--h4">Instagram: <span data-site-value="instagramHandle">@ariane.aestetica</span></h4>
                 </a>
 
             </div>
@@ -380,7 +310,8 @@
         </section>
 
         <section class="agendamento__ceo">
-            <img src="img/Arianeperfil.jpg" alt="ceo empresa" class="ceo">
+            <img src="img/Arianeperfil.jpg" alt="Ariane Nunes, terapeuta massagista" class="ceo"
+                loading="lazy" decoding="async" width="988" height="1002">
             <p>"Ariane Nunes Terapeuta Massagista"</p>
         </section>
 
@@ -389,33 +320,34 @@
     <div class="map">
         <h2 class="heading-2 map__heading-2">Venha conhecer nossa unidade</h2>
 
-        <iframe
+        <iframe title="Mapa da unidade Ariane Nunes em Portimão"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d943.3190772464945!2d-8.535110630355131!3d37.12929916748962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1b29d82a2f5845%3A0x52f68fd83f244c82!2sPsicanalista%20Terapias%20integrativas%20-%20Portim%C3%A3o%20Ariane%20Nunes!5e1!3m2!1spt-PT!2spt!4v1793036958626!5m2!1spt-PT!2spt"
             width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
             referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
 
+    </main>
     <footer class="footer">
-        <div class="footer__links" aria-label="Redes sociais e contato">
-            <a href="https://www.instagram.com/ariane.aestetica/" target="_blank"
-                rel="noopener noreferrer" aria-label="Instagram de Ariane Nunes">
+        <nav class="footer__links" aria-label="Redes sociais e contato">
+            <a href="https://www.instagram.com/ariane.aestetica/" data-site-link="instagram" target="_blank" rel="noopener noreferrer"
+                aria-label="Instagram de Ariane Nunes">
                 <svg aria-hidden="true">
-                    <use xlink:href="img/symbol-defs.svg#icon-instagram"></use>
+                    <use xlink:href="img/site-icons.svg#icon-instagram"></use>
                 </svg>
             </a>
-            <a href="https://wa.me/351910526079" target="_blank"
-                rel="noopener noreferrer" aria-label="WhatsApp de Ariane Nunes">
+            <a href="https://wa.me/351910526079?text=Ol%C3%A1%21+Estou+vindo+do+site+e+gostaria+de+saber+mais+sobre+os+tratamentos." data-site-link="whatsapp-contact" target="_blank" rel="noopener noreferrer"
+                aria-label="WhatsApp de Ariane Nunes">
                 <svg aria-hidden="true">
-                    <use xlink:href="img/symbol-defs.svg#icon-whatsapp"></use>
+                    <use xlink:href="img/site-icons.svg#icon-whatsapp"></use>
                 </svg>
             </a>
-        </div>
+        </nav>
     </footer>
 
     <script src="js/functions.js"></script>
     <script src="js/gallery.js"></script>
     <!-- <script src="js/popup.js"></script> -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script>
         AOS.init();
     </script>

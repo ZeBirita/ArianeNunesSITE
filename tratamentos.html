@@ -5,7 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="preload" as="image" href="img/wallhaven-73wpro-optimized.jpg">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/site-layout.css">
     <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i|Nunito:300,300i" rel="stylesheet">
@@ -14,219 +18,213 @@
     <title>Tratamentos</title>
 </head>
 
-<body class="container-2">
-    <nav class="navbar">
-
-        <ul class="nav">
+<body>
+    <!-- SITE_NAV_START -->
+<a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+<nav class="navbar" aria-label="Navegação principal">
+    <ul class="nav" id="primary-navigation">
+        <li class="nav__brand">
             <a class="navbar__logo" href="index.html" aria-label="Ir para a página inicial">
-                <img src="img/ArianeLOGOsemfundo.png" alt="Logo clinica" class="navbar__img navbar__section">
+                <img src="img/ArianeLOGOsemfundo.png" alt="Logo Ariane Nunes"
+                    class="navbar__img navbar__section" width="774" height="232">
             </a>
-            <li class="nav__item nav__item--1">
-                <a class="nav__link" href="index.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-home"></use>
-                    </svg>
-                    Início
-                </a>
-            </li>
-            <li class="nav__item nav__item--2">
-                <a class="nav__link" href="tratamentos.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-lab"></use>
-                    </svg>
-                    Tratamentos
-                </a>
-            </li>
-            <li class="nav__item nav__item--3">
-                <a class="nav__link" href="fale-conosco.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-clipboard"></use>
-                    </svg>
-                    Fale Conosco
-                </a>
-            </li>
+        </li>
+        <li class="nav__item nav__item--1">
+            <a class="nav__link" href="index.html" >
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-home"></use>
+                </svg>
+                Início
+            </a>
+        </li>
+        <li class="nav__item nav__item--2">
+            <a class="nav__link" href="tratamentos.html" aria-current="page">
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-lab"></use>
+                </svg>
+                Tratamentos
+            </a>
+        </li>
+        <li class="nav__item nav__item--3">
+            <a class="nav__link" href="fale-conosco.html" >
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-clipboard"></use>
+                </svg>
+                Fale Conosco
+            </a>
+        </li>
+        <li class="nav__item nav__item--4">
+            <button class="nav__link" id="menu-event" type="button" aria-label="Abrir menu"
+                aria-controls="primary-navigation" aria-expanded="false">
+                <svg class="nav__svg nav__svg--menu" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-menu"></use>
+                </svg>
+            </button>
+        </li>
+    </ul>
+</nav>
 
-            <li class="nav__item nav__item--4">
-                <a class="nav__link" id="menu-event">
-                    <svg class="nav__svg nav__svg--menu">
-                        <use xlink:href="img/symbol-defs.svg#icon-menu"></use>
-                    </svg>
-                </a>
-            </li>
-        </ul>
-    </nav>
+<!-- SITE_NAV_END -->
 
+    <main class="container-2" id="main-content">
     <header class="header-2">
-        <h2 class="heading-2 header-2__h2">Tratamentos</h2>
+        <h1 class="heading-2 header-2__h2">Tratamentos</h1>
     </header>
 
     <section class="services">
         <div data-aos="fade-right" class="services__servicos">
-            <img src="img/reike.jpg" alt="Imagem ilustrativa do tratamento REIKE" class="services__img">
-
+            <img src="img/reike.jpg" alt="Imagem ilustrativa do tratamento REIKE" class="services__img"
+                loading="lazy" decoding="async" width="2000" height="1334">
             <div class="services__text">
-                <h3 class="heading-3 services__text--heading">REIKE</h3>
-                <p class="paragraph">
-                    Prática integrativa de relaxamento que utiliza a imposição ou aproximação das mãos. Pode ser
-                    procurada como complemento ao autocuidado e não substitui acompanhamento de saúde.
-                </p>
+                <h2 class="heading-3 services__text--heading">REIKE</h2>
+                <p class="paragraph">Prática integrativa de relaxamento que utiliza a imposição ou aproximação das mãos. Pode ser
+                    procurada como complemento ao autocuidado e não substitui acompanhamento de saúde.</p>
             </div>
             <a href="reike.html" class="btn-link services__btn">Saiba Mais</a>
         </div>
 
         <div data-aos="fade-right" class="services__servicos">
-            <img src="img/drenagemlinfatica.jpg" alt="Imagem ilustrativa de drenagem linfática" class="services__img">
-
+            <img src="img/drenagemlinfatica.jpg" alt="Imagem ilustrativa de drenagem linfática" class="services__img"
+                loading="lazy" decoding="async" width="1000" height="667">
             <div class="services__text">
-                <h3 class="heading-3 services__text--heading">Drenagem Linfática</h3>
-                <p class="paragraph">
-                    Técnica manual com movimentos suaves e ritmados, que pode auxiliar no manejo de inchaço em
-                    situações específicas, conforme avaliação profissional.
-                </p>
+                <h2 class="heading-3 services__text--heading">Drenagem Linfática</h2>
+                <p class="paragraph">Técnica manual com movimentos suaves e ritmados, que pode auxiliar no manejo de inchaço em
+                    situações específicas, conforme avaliação profissional.</p>
             </div>
             <a href="drenagem-linfatica.html" class="btn-link services__btn">Saiba Mais</a>
         </div>
 
         <div data-aos="fade-right" class="services__servicos">
-            <img src="img/massagemrelaxante.jpg" alt="Imagem ilustrativa de massagem relaxante" class="services__img">
-
+            <img src="img/massagemrelaxante.jpg" alt="Imagem ilustrativa de massagem relaxante" class="services__img"
+                loading="lazy" decoding="async" width="800" height="800">
             <div class="services__text">
-                <h3 class="heading-3 services__text--heading">Massagem Relaxante</h3>
-                <p class="paragraph">
-                    Massagem com manobras suaves e ritmo contínuo, planejada para proporcionar um momento de
-                    relaxamento e bem-estar, respeitando o conforto de cada pessoa.
-                </p>
+                <h2 class="heading-3 services__text--heading">Massagem Relaxante</h2>
+                <p class="paragraph">Massagem com manobras suaves e ritmo contínuo, planejada para proporcionar um momento de
+                    relaxamento e bem-estar, respeitando o conforto de cada pessoa.</p>
             </div>
             <a href="massagem-relaxante.html" class="btn-link services__btn">Saiba Mais</a>
         </div>
 
         <div data-aos="fade-right" class="services__servicos">
-            <img src="img/massagemdesportiva.jpg" alt="Imagem ilustrativa de massagem desportiva" class="services__img">
-
+            <img src="img/massagemdesportiva.jpg" alt="Imagem ilustrativa de massagem desportiva" class="services__img"
+                loading="lazy" decoding="async" width="2560" height="1708">
             <div class="services__text">
-                <h3 class="heading-3 services__text--heading">Massagem Desportiva</h3>
-                <p class="paragraph">
-                    Técnica manual direcionada às necessidades de pessoas fisicamente ativas, com manobras ajustadas
-                    ao objetivo e à tolerância individual. Não substitui avaliação de lesões ou dor persistente.
-                </p>
+                <h2 class="heading-3 services__text--heading">Massagem Desportiva</h2>
+                <p class="paragraph">Técnica manual direcionada às necessidades de pessoas fisicamente ativas, com manobras ajustadas
+                    ao objetivo e à tolerância individual. Não substitui avaliação de lesões ou dor persistente.</p>
             </div>
             <a href="massagem-desportiva.html" class="btn-link services__btn">Saiba Mais</a>
         </div>
 
         <div data-aos="fade-right" class="services__servicos">
-            <img src="img/massagemmodeladora.jpg" alt="Imagem ilustrativa de massagem modeladora" class="services__img">
-
+            <img src="img/massagemmodeladora.jpg" alt="Imagem ilustrativa de massagem modeladora" class="services__img"
+                loading="lazy" decoding="async" width="800" height="800">
             <div class="services__text">
-                <h3 class="heading-3 services__text--heading">Massagem Modeladora</h3>
-                <p class="paragraph">
-                    Massagem com manobras firmes aplicadas em áreas definidas, com intensidade adaptada ao conforto.
-                    Pode causar vermelhidão temporária e não substitui hábitos saudáveis nem promove emagrecimento.
-                </p>
+                <h2 class="heading-3 services__text--heading">Massagem Modeladora</h2>
+                <p class="paragraph">Massagem com manobras firmes aplicadas em áreas definidas, com intensidade adaptada ao conforto.
+                    Pode causar vermelhidão temporária e não substitui hábitos saudáveis nem promove emagrecimento.</p>
             </div>
             <a href="massagem-modeladora.html" class="btn-link services__btn">Saiba Mais</a>
         </div>
 
         <div data-aos="fade-right" class="services__servicos">
-            <img src="img/massagempedras.jpg" alt="Imagem ilustrativa de massagem com pedras quentes"
-                class="services__img">
-
+            <img src="img/massagempedras.jpg" alt="Imagem ilustrativa de massagem com pedras quentes" class="services__img"
+                loading="lazy" decoding="async" width="1280" height="853">
             <div class="services__text">
-                <h3 class="heading-3 services__text--heading">Massagem com Pedras Quentes</h3>
-                <p class="paragraph">
-                    Massagem relaxante que combina manobras manuais e pedras aquecidas a uma temperatura confortável,
-                    sempre verificadas pelo profissional antes do contato com a pele.
-                </p>
+                <h2 class="heading-3 services__text--heading">Massagem com Pedras Quentes</h2>
+                <p class="paragraph">Massagem relaxante que combina manobras manuais e pedras aquecidas a uma temperatura confortável,
+                    sempre verificadas pelo profissional antes do contato com a pele.</p>
             </div>
             <a href="massagem-pedras-quentes.html" class="btn-link services__btn">Saiba Mais</a>
         </div>
 
         <div data-aos="fade-right" class="services__servicos">
-            <img src="img/massagempes.jpg" alt="Imagem ilustrativa de massagem relaxante com vela nos pés"
-                class="services__img">
-
+            <img src="img/massagempes.jpg" alt="Imagem ilustrativa de massagem relaxante com vela nos pés" class="services__img"
+                loading="lazy" decoding="async" width="678" height="452">
             <div class="services__text">
-                <h3 class="heading-3 services__text--heading">Massagem Relaxante com Vela nos Pés</h3>
-                <p class="paragraph">
-                    Cuidado relaxante para os pés que utiliza vela cosmética apropriada para massagem, derretida e
-                    testada em temperatura segura. Não se utiliza vela comum sobre a pele.
-                </p>
+                <h2 class="heading-3 services__text--heading">Massagem Relaxante com Vela nos Pés</h2>
+                <p class="paragraph">Cuidado relaxante para os pés que utiliza vela cosmética apropriada para massagem, derretida e
+                    testada em temperatura segura. Não se utiliza vela comum sobre a pele.</p>
             </div>
             <a href="massagem-relaxante-vela-pes.html" class="btn-link services__btn">Saiba Mais</a>
         </div>
 
         <div data-aos="fade-right" class="services__servicos">
-            <img src="img/spapes.jpg" alt="Imagem ilustrativa de SPA dos pés" class="services__img">
-
+            <img src="img/spapes.jpg" alt="Imagem ilustrativa de SPA dos pés" class="services__img"
+                loading="lazy" decoding="async" width="640" height="480">
             <div class="services__text">
-                <h3 class="heading-3 services__text--heading">SPA dos Pés</h3>
-                <p class="paragraph">
-                    Ritual de cuidado dos pés que pode incluir higienização, imersão, esfoliação e hidratação,
-                    conforme o protocolo combinado e as necessidades da pessoa.
-                </p>
+                <h2 class="heading-3 services__text--heading">SPA dos Pés</h2>
+                <p class="paragraph">Ritual de cuidado dos pés que pode incluir higienização, imersão, esfoliação e hidratação,
+                    conforme o protocolo combinado e as necessidades da pessoa.</p>
             </div>
             <a href="spa-dos-pes.html" class="btn-link services__btn">Saiba Mais</a>
         </div>
 
         <div data-aos="fade-right" class="services__servicos">
-            <img src="img/reflexologia.jpg" alt="Imagem ilustrativa de reflexologia" class="services__img">
-
+            <img src="img/reflexologia.jpg" alt="Imagem ilustrativa de reflexologia" class="services__img"
+                loading="lazy" decoding="async" width="888" height="585">
             <div class="services__text">
-                <h3 class="heading-3 services__text--heading">Reflexologia</h3>
-                <p class="paragraph">
-                    Técnica de pressão e toque em áreas dos pés, realizada para promover relaxamento e bem-estar.
-                    Não diagnostica nem trata doenças ou condições de órgãos internos.
-                </p>
+                <h2 class="heading-3 services__text--heading">Reflexologia</h2>
+                <p class="paragraph">Técnica de pressão e toque em áreas dos pés, realizada para promover relaxamento e bem-estar.
+                    Não diagnostica nem trata doenças ou condições de órgãos internos.</p>
             </div>
             <a href="reflexologia.html" class="btn-link services__btn">Saiba Mais</a>
         </div>
 
         <div data-aos="fade-right" class="services__servicos">
-            <img src="img/hidratacaoargila.jpg" alt="Imagem ilustrativa de hidratação com argila e parafina"
-                class="services__img">
-
+            <img src="img/hidratacaoargila.jpg" alt="Imagem ilustrativa de hidratação com argila e parafina" class="services__img"
+                loading="lazy" decoding="async" width="800" height="600">
             <div class="services__text">
-                <h3 class="heading-3 services__text--heading">Hidratação com Argila e Parafina</h3>
-                <p class="paragraph">
-                    Protocolo cosmético que combina máscara de argila e aplicação de parafina cosmética para cuidado
-                    da pele. A escolha dos produtos e a temperatura são avaliadas antes da aplicação.
-                </p>
+                <h2 class="heading-3 services__text--heading">Hidratação com Argila e Parafina</h2>
+                <p class="paragraph">Protocolo cosmético que combina máscara de argila e aplicação de parafina cosmética para cuidado
+                    da pele. A escolha dos produtos e a temperatura são avaliadas antes da aplicação.</p>
             </div>
             <a href="hidratacao-argila-parafina.html" class="btn-link services__btn">Saiba Mais</a>
         </div>
 
         <div data-aos="fade-right" class="services__servicos">
-            <img src="img/taping.jpg" alt="Imagem ilustrativa de taping" class="services__img">
-
+            <img src="img/taping.jpg" alt="Imagem ilustrativa de taping" class="services__img"
+                loading="lazy" decoding="async" width="1195" height="896">
             <div class="services__text">
-                <h3 class="heading-3 services__text--heading">Taping</h3>
-                <p class="paragraph">
-                    Aplicação de fita elástica sobre a pele como recurso complementar de suporte ou estímulo sensorial,
-                    definida conforme avaliação e objetivo individual.
-                </p>
+                <h2 class="heading-3 services__text--heading">Taping</h2>
+                <p class="paragraph">Aplicação de fita elástica sobre a pele como recurso complementar de suporte ou estímulo sensorial,
+                    definida conforme avaliação e objetivo individual.</p>
             </div>
             <a href="taping.html" class="btn-link services__btn">Saiba Mais</a>
         </div>
 
         <div data-aos="fade-right" class="services__servicos">
-            <img src="img/depilacaocera.jpg" alt="Imagem ilustrativa de depilação a cera" class="services__img">
-
+            <img src="img/depilacaocera.jpg" alt="Imagem ilustrativa de depilação a cera" class="services__img"
+                loading="lazy" decoding="async" width="1320" height="795">
             <div class="services__text">
-                <h3 class="heading-3 services__text--heading">Depilação a Cera</h3>
-                <p class="paragraph">
-                    Remoção temporária dos pelos com cera cosmética, realizada na região combinada e com atenção à
-                    temperatura do produto e à sensibilidade da pele.
-                </p>
+                <h2 class="heading-3 services__text--heading">Depilação a Cera</h2>
+                <p class="paragraph">Remoção temporária dos pelos com cera cosmética, realizada na região combinada e com atenção à
+                    temperatura do produto e à sensibilidade da pele.</p>
             </div>
             <a href="depilacao-cera.html" class="btn-link services__btn">Saiba Mais</a>
         </div>
     </section>
 
+    </main>
     <footer class="footer">
-
+        <nav class="footer__links" aria-label="Redes sociais e contato">
+            <a href="https://www.instagram.com/ariane.aestetica/" data-site-link="instagram" target="_blank" rel="noopener noreferrer"
+                aria-label="Instagram de Ariane Nunes">
+                <svg aria-hidden="true">
+                    <use xlink:href="img/site-icons.svg#icon-instagram"></use>
+                </svg>
+            </a>
+            <a href="https://wa.me/351910526079?text=Ol%C3%A1%21+Estou+vindo+do+site+e+gostaria+de+saber+mais+sobre+os+tratamentos." data-site-link="whatsapp-contact" target="_blank" rel="noopener noreferrer"
+                aria-label="WhatsApp de Ariane Nunes">
+                <svg aria-hidden="true">
+                    <use xlink:href="img/site-icons.svg#icon-whatsapp"></use>
+                </svg>
+            </a>
+        </nav>
     </footer>
 
     <script src="js/functions.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script>
         AOS.init();
     </script>

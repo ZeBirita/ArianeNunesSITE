@@ -280,7 +280,7 @@ body {
       color: black; }
 
 .header-2 {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.301), rgba(0, 0, 0, 0.267)), url(../img/wallhaven-73wpro.jpg); }
+  background-image: linear-gradient(rgba(0, 0, 0, 0.301), rgba(0, 0, 0, 0.267)), url(../img/wallhaven-73wpro-optimized.jpg); }
 
 .header-3 {
   background-image: linear-gradient(rgba(0, 0, 0, 0.301), rgba(0, 0, 0, 0.267)), url(../img/depilacao_a_laser.jpg); }
@@ -340,7 +340,7 @@ body {
 .nav {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(5, minmax(15rem, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   height: 8vh;
   align-items: center;
   /*&__link:focus {

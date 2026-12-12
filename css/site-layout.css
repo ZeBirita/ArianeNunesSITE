@@ -2,11 +2,74 @@
     text-decoration: none;
 }
 
-.container-3 {
-    grid-template-rows: 72px 0;
+.skip-link {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 200;
+    padding: 1rem 1.5rem;
+    color: var(--color-primary-dark);
+    background: white;
+    transform: translateY(-200%);
 }
 
-@media only screen and (max-width: 620px) {
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+:where(a, button, input, textarea, select):focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+}
+
+.contato__formulario input:focus-visible,
+.contato__formulario textarea:focus-visible {
+    outline: 3px solid var(--color-primary-dark);
+    outline-offset: 2px;
+}
+
+.nav__item--4 {
+    display: none;
+}
+
+.nav__item--4 .nav__link {
+    border: 0;
+    background: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+
+.navbar__img {
+    height: auto;
+}
+
+.contact-page {
+    grid-template-rows: 72px auto;
+}
+
+.contact-page .contato {
+    grid-row: 2;
+}
+
+.contact-page .contato__formulario {
+    max-width: 100%;
+}
+
+.tratamentos__img {
+    display: block;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+}
+
+@supports (height: 100svh) {
+    .container {
+        grid-template-rows: min-content 100svh;
+    }
+}
+
+@media only screen and (max-width: 720px) {
     html {
         font-size: 62.5%;
     }
@@ -21,8 +84,8 @@
             [full-end];
     }
 
-    .container-3 {
-        grid-template-rows: 68px 0;
+    .contact-page {
+        grid-template-rows: 64px auto;
     }
 
     .navbar {
@@ -40,9 +103,12 @@
         padding: 8px 16px;
     }
 
-    .navbar__logo {
+    .nav__brand {
         grid-column: 1;
         grid-row: 1;
+    }
+
+    .navbar__logo {
         display: block;
         max-width: 160px;
     }
@@ -56,6 +122,23 @@
     .navbar .nav .nav__item--2,
     .navbar .nav .nav__item--3 {
         grid-column: 1 / -1;
+        display: none;
+    }
+
+    .navbar .nav .nav__svg--menu {
+        display: block;
+        width: 32px;
+        height: 32px;
+    }
+
+    .navbar.responsive .nav .nav__item--1,
+    .navbar.responsive .nav .nav__item--2,
+    .navbar.responsive .nav .nav__item--3 {
+        display: block;
+    }
+
+    .navbar.responsive .nav .nav__item {
+        display: block;
     }
 
     .navbar.responsive .nav .nav__item--1 .nav__link,
@@ -69,9 +152,22 @@
         padding-left: 2rem;
     }
 
-    .navbar .nav .nav__item--4 {
+    html .navbar .nav .nav__item--4 {
         grid-column: 2;
         grid-row: 1;
+        display: block;
+    }
+
+    .navbar .nav .nav__item--4 .nav__link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        min-height: 48px;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        cursor: pointer;
     }
 
     .navbar.responsive {
@@ -125,7 +221,8 @@
         font-size: clamp(3.2rem, 10vw, 6rem);
     }
 
-    .heading-2 {
+    html .heading-2 {
+        font-size: clamp(2.4rem, 8vw, 4rem);
         letter-spacing: 0;
     }
 
@@ -155,7 +252,7 @@
 
     .contato__formulario {
         width: auto;
-        max-width: none;
+        max-width: 100%;
         margin: 3rem 1.5rem;
         padding: 2rem;
     }
@@ -288,7 +385,57 @@
     margin: 3rem 0;
 }
 
-@media only screen and (max-width: 620px) and (prefers-reduced-motion: reduce) {
+.map iframe {
+    max-width: 100%;
+}
+
+@media only screen and (min-width: 721px) and (max-width: 900px) {
+    html {
+        font-size: 55%;
+    }
+
+    .container,
+    .container-2,
+    .container-3 {
+        grid-template-columns:
+            [full-start] minmax(1.5rem, 1fr)
+            [center-start] repeat(8, [col-start] minmax(0, 1fr) [col-end])
+            [center-end] minmax(1.5rem, 1fr)
+            [full-end];
+    }
+}
+
+@media only screen and (min-width: 721px) and (max-width: 879px) {
+    .container-2 .services {
+        grid-column: full-start / full-end;
+        margin: 4rem 1.5rem;
+    }
+
+    .container-2 .services__servicos {
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        min-width: 0;
+    }
+
+    .container-2 .services__img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        min-width: 0;
+    }
+
+    .container-2 .services__text {
+        width: auto;
+        max-width: 100%;
+        min-width: 0;
+        padding: 2rem;
+    }
+
+    .container-2 .services__btn {
+        margin-left: 1rem;
+    }
+}
+
+@media only screen and (max-width: 720px) and (prefers-reduced-motion: reduce) {
     .features .feature .feature__img::before,
     .features .feature:not(.feature--show-caption) .feature__img--caption,
     .features .feature--show-caption .feature__img--caption {
@@ -296,7 +443,7 @@
     }
 }
 
-@media only screen and (min-width: 621px) {
+@media only screen and (min-width: 721px) {
     .agendamento {
         margin: 3rem 0 2rem;
         padding: 6rem;
@@ -354,7 +501,7 @@
     }
 }
 
-@media only screen and (max-width: 620px) {
+@media only screen and (max-width: 720px) {
     .tratamentos__visual {
         display: contents;
     }
@@ -370,5 +517,32 @@
     .tratamentos__description--text {
         grid-column: auto;
         grid-row: auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html:focus-within {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-delay: 0ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-delay: 0ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    [data-aos] {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    .tratamentos__description--text {
+        padding: 2rem;
     }
 }

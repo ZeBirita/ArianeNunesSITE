@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/site-layout.css">
     <link rel="stylesheet" href="css/tratamento-images.css">
@@ -13,67 +14,67 @@
     <link rel="shortcut icon" href="#" type="image/png">
     <title>Massagem com Pedras Quentes</title>
 </head>
-
-<body class="container-3">
-    <nav class="navbar">
-
-        <ul class="nav">
-            <a class="navbar__logo" href="index.html" aria-label="Ir para a página inicial">
-                <img src="img/ArianeLOGOsemfundo.png" alt="Logo clinica"
-                    class="navbar__img navbar__section">
-            </a>
+<body>
+    <!-- SITE_NAV_START -->
+    <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+    <nav class="navbar" aria-label="Navegação principal">
+        <ul class="nav" id="primary-navigation">
+            <li class="nav__brand">
+                <a class="navbar__logo" href="index.html" aria-label="Ir para a página inicial">
+                    <img src="img/ArianeLOGOsemfundo.png" alt="Logo Ariane Nunes"
+                        class="navbar__img navbar__section" width="774" height="232">
+                </a>
+            </li>
             <li class="nav__item nav__item--1">
-                <a class="nav__link" href="index.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-home"></use>
+                <a class="nav__link" href="index.html" >
+                    <svg class="nav__svg" aria-hidden="true">
+                        <use href="img/site-icons.svg#icon-home"></use>
                     </svg>
                     Início
                 </a>
             </li>
             <li class="nav__item nav__item--2">
-                <a class="nav__link" href="tratamentos.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-lab"></use>
+                <a class="nav__link" href="tratamentos.html" aria-current="page">
+                    <svg class="nav__svg" aria-hidden="true">
+                        <use href="img/site-icons.svg#icon-lab"></use>
                     </svg>
                     Tratamentos
                 </a>
             </li>
             <li class="nav__item nav__item--3">
-                <a class="nav__link" href="fale-conosco.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-clipboard"></use>
+                <a class="nav__link" href="fale-conosco.html" >
+                    <svg class="nav__svg" aria-hidden="true">
+                        <use href="img/site-icons.svg#icon-clipboard"></use>
                     </svg>
                     Fale Conosco
                 </a>
             </li>
-
             <li class="nav__item nav__item--4">
-                <a class="nav__link" id="menu-event">
-                    <svg class="nav__svg nav__svg--menu">
-                        <use xlink:href="img/symbol-defs.svg#icon-menu"></use>
+                <button class="nav__link" id="menu-event" type="button" aria-label="Abrir menu"
+                    aria-controls="primary-navigation" aria-expanded="false">
+                    <svg class="nav__svg nav__svg--menu" aria-hidden="true">
+                        <use href="img/site-icons.svg#icon-menu"></use>
                     </svg>
-                </a>
+                </button>
             </li>
         </ul>
     </nav>
-
-    <header class="header-3">
-        <h2 class="heading-2 header-3__h2">
-            Massagem com Pedras Quentes
-        </h2>
-    </header>
-
-    <section class="tratamentos">
-
-        <div class="tratamentos__description">
-
-            <div class="tratamentos__visual">
-                <img src="img/massagempedras.jpg" alt="Massagem com pedras quentes" class="tratamentos__img">
-                <a href="fale-conosco.html?tratamento=Massagem%20com%20Pedras%20Quentes" class="btn-link tratamentos__btn"> Agende Uma Sessão </a>
-            </div>
+    <!-- SITE_NAV_END -->
+    <main class="container-3 treatment-page" id="main-content">
+        <header class="header-3">
+            <h1 class="heading-2 header-3__h2">Massagem com Pedras Quentes</h1>
+        </header>
+        <section class="tratamentos" aria-label="Informações sobre Massagem com Pedras Quentes">
+            <div class="tratamentos__description">
+                <div class="tratamentos__visual">
+                    <img src="img/massagempedras.jpg" alt="Massagem com pedras quentes" class="tratamentos__img"
+                        loading="lazy" decoding="async" width="1280" height="853">
+                    <a href="fale-conosco.html?tratamento=Massagem%20com%20Pedras%20Quentes"
+                        class="btn-link tratamentos__btn">Agende Uma Sessão</a>
+                </div>
 
             <div class="tratamentos__description--text">
-                <h3 class="heading-3"> Descrição </h3>
+                <h2 class="heading-3"> Descrição </h2>
                 <p class="paragraph">A massagem com pedras quentes combina manobras manuais relaxantes com pedras
                     aquecidas, usadas sobre ou junto ao corpo. O calor e a pressão são sempre ajustados ao conforto
                     individual. A sessão deve ser adaptada ou evitada quando houver sensibilidade térmica ou condição
@@ -87,16 +88,15 @@
             </div>
 
             <div class="tratamentos__description--text">
-                <h3 class="heading-3"> Como Funciona </h3>
+                <h2 class="heading-3"> Como Funciona </h2>
                 <p class="paragraph">Após uma conversa sobre preferências e cuidados, o profissional aquece as
                     pedras próprias para massagem e testa cuidadosamente a temperatura. As pedras são aplicadas em
                     áreas combinadas e podem ser usadas junto a manobras manuais. A temperatura e a pressão são
                     verificadas durante toda a sessão; avise se sentir calor excessivo.</p>
-
             </div>
 
             <div class="tratamentos__description--text tratamentos__description--results">
-                <h3 class="heading-3"> Resultados </h3>
+                <h2 class="heading-3"> Resultados </h2>
 
                 <ul class="list">
                     <li class="list__item">Pode proporcionar relaxamento e sensação de aconchego durante a sessão.</li>
@@ -105,16 +105,25 @@
                     <li class="list__item">Interrompa o atendimento se o calor provocar ardor ou desconforto.</li>
                 </ul>
             </div>
-
-        </div>
-
-    </section>
-
+            </div>
+        </section>
+    </main>
     <footer class="footer">
-
+        <nav class="footer__links" aria-label="Redes sociais e contato">
+            <a href="https://www.instagram.com/ariane.aestetica/" data-site-link="instagram" target="_blank" rel="noopener noreferrer"
+                aria-label="Instagram de Ariane Nunes">
+                <svg aria-hidden="true">
+                    <use xlink:href="img/site-icons.svg#icon-instagram"></use>
+                </svg>
+            </a>
+            <a href="https://wa.me/351910526079?text=Ol%C3%A1%21+Estou+vindo+do+site+e+gostaria+de+saber+mais+sobre+os+tratamentos." data-site-link="whatsapp-contact" target="_blank" rel="noopener noreferrer"
+                aria-label="WhatsApp de Ariane Nunes">
+                <svg aria-hidden="true">
+                    <use xlink:href="img/site-icons.svg#icon-whatsapp"></use>
+                </svg>
+            </a>
+        </nav>
     </footer>
-
     <script src="js/functions.js"></script>
 </body>
-
 </html>

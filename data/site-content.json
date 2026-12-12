@@ -1,0 +1,413 @@
+{
+  "contact": {
+    "whatsappNumber": "351910526079",
+    "whatsappDisplay": "+ 351 910 526 079",
+    "whatsappUrl": "https://wa.me/351910526079",
+    "whatsappContactMessage": "Olá! Estou vindo do site e gostaria de saber mais sobre os tratamentos.",
+    "address": "Rua Sidonio Pais, Ed. São Francisco, Loja A, R/C",
+    "instagramUrl": "https://www.instagram.com/ariane.aestetica/",
+    "instagramHandle": "@ariane.aestetica"
+  },
+  "assets": {
+    "img/ArianeLOGOsemfundo.png": {
+      "width": 774,
+      "height": 232
+    },
+    "img/reike.jpg": {
+      "width": 2000,
+      "height": 1334
+    },
+    "img/drenagemlinfatica.jpg": {
+      "width": 1000,
+      "height": 667
+    },
+    "img/massagemrelaxante.jpg": {
+      "width": 800,
+      "height": 800
+    },
+    "img/massagemdesportiva.jpg": {
+      "width": 2560,
+      "height": 1708
+    },
+    "img/massagemmodeladora.jpg": {
+      "width": 800,
+      "height": 800
+    },
+    "img/massagempedras.jpg": {
+      "width": 1280,
+      "height": 853
+    },
+    "img/massagempes.jpg": {
+      "width": 678,
+      "height": 452
+    },
+    "img/spapes.jpg": {
+      "width": 640,
+      "height": 480
+    },
+    "img/reflexologia.jpg": {
+      "width": 888,
+      "height": 585
+    },
+    "img/hidratacaoargila.jpg": {
+      "width": 800,
+      "height": 600
+    },
+    "img/taping.jpg": {
+      "width": 1195,
+      "height": 896
+    },
+    "img/depilacaocera.jpg": {
+      "width": 1320,
+      "height": 795
+    },
+    "img/gallery-1.jpg": {
+      "width": 900,
+      "height": 1600
+    },
+    "img/gallery-2.jpg": {
+      "width": 900,
+      "height": 1600
+    },
+    "img/gallery-3.jpg": {
+      "width": 609,
+      "height": 931
+    },
+    "img/gallery-4.jpg": {
+      "width": 1536,
+      "height": 2048
+    },
+    "img/gallery-5.jpg": {
+      "width": 1536,
+      "height": 2048
+    },
+    "img/gallery-6.jpg": {
+      "width": 1536,
+      "height": 2048
+    },
+    "img/gallery-7.jpg": {
+      "width": 1536,
+      "height": 2048
+    },
+    "img/gallery-8.jpg": {
+      "width": 1536,
+      "height": 2048
+    },
+    "img/gallery-9.jpg": {
+      "width": 1200,
+      "height": 1600
+    },
+    "img/Arianeperfil.jpg": {
+      "width": 988,
+      "height": 1002
+    }
+  },
+  "treatments": [
+    {
+      "slug": "reike",
+      "page": "reike.html",
+      "title": "REIKE",
+      "image": "img/reike.jpg",
+      "imageAlt": "Imagem ilustrativa do tratamento REIKE",
+      "detailImageAlt": "REIKE",
+      "headerClass": "header-4",
+      "bodyClasses": [],
+      "summaryHtml": "Prática integrativa de relaxamento que utiliza a imposição ou aproximação das mãos. Pode ser\n                    procurada como complemento ao autocuidado e não substitui acompanhamento de saúde.",
+      "sections": [
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Descrição </h2>\n                <p class=\"paragraph\">REIKE (Reiki) é uma prática integrativa de relaxamento que pode envolver a\n                    imposição ou aproximação das mãos, sem manipulação física. É procurada como um momento de\n                    tranquilidade e autocuidado e não substitui avaliação, diagnóstico ou tratamento de saúde.</p>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">A prática é não invasiva e realizada com a pessoa vestida.</li>\n                    <li class=\"list__item\">A experiência é individual e pode ser adaptada ao conforto de cada pessoa.</li>\n                    <li class=\"list__item\">Não substitui cuidados médicos, psicológicos ou outros tratamentos recomendados.</li>\n                </ul>"
+        },
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Como Funciona </h2>\n                <p class=\"paragraph\">A sessão começa com uma conversa sobre as expectativas e o conforto da pessoa.\n                    Em seguida, ela permanece sentada ou deitada, vestida, enquanto o profissional posiciona as mãos\n                    suavemente sobre o corpo ou próximo a ele. A duração e a frequência são combinadas previamente.\n                    A pessoa pode pedir para interromper a sessão a qualquer momento.</p>"
+        },
+        {
+          "className": "tratamentos__description--text tratamentos__description--results",
+          "html": "<h2 class=\"heading-3\"> Resultados </h2>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">Algumas pessoas relatam relaxamento ou bem-estar durante ou após a sessão.</li>\n                    <li class=\"list__item\">As sensações variam de pessoa para pessoa e não há resultado terapêutico garantido.</li>\n                    <li class=\"list__item\">A prática não deve ser apresentada como cura ou tratamento de doenças.</li>\n                    <li class=\"list__item\">Procure um profissional de saúde para qualquer necessidade clínica.</li>\n                </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "drenagem-linfatica",
+      "page": "drenagem-linfatica.html",
+      "title": "Drenagem Linfática",
+      "image": "img/drenagemlinfatica.jpg",
+      "imageAlt": "Imagem ilustrativa de drenagem linfática",
+      "detailImageAlt": "Drenagem linfática",
+      "headerClass": "header-7",
+      "bodyClasses": [],
+      "summaryHtml": "Técnica manual com movimentos suaves e ritmados, que pode auxiliar no manejo de inchaço em\n                    situações específicas, conforme avaliação profissional.",
+      "sections": [
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Descrição </h2>\n                <p class=\"paragraph\">A drenagem linfática é uma técnica manual com movimentos leves, lentos e\n                    ritmados, realizada para estimular o fluxo linfático superficial. Pode ser utilizada em situações\n                    específicas após avaliação individual. Não é uma massagem vigorosa e não substitui cuidados de\n                    saúde quando há inchaço persistente ou sem causa conhecida.</p>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">As manobras são suaves e ajustadas ao conforto de cada pessoa.</li>\n                    <li class=\"list__item\">A frequência e a região são definidas após avaliação.</li>\n                    <li class=\"list__item\">Informe condições de saúde, cirurgias recentes, gestação e medicamentos.</li>\n                </ul>"
+        },
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Como Funciona </h2>\n                <p class=\"paragraph\">Após conversar sobre o histórico e os objetivos, o profissional realiza\n                    movimentos manuais suaves e sequenciais na região combinada. A pressão permanece confortável e\n                    pode ser ajustada durante a sessão. A indicação deve ser discutida com um profissional de saúde\n                    em situações como infecção, trombose suspeita, doença cardíaca ou cirurgia recente.</p>"
+        },
+        {
+          "className": "tratamentos__description--text tratamentos__description--results",
+          "html": "<h2 class=\"heading-3\"> Resultados </h2>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">Algumas pessoas relatam sensação de leveza ou conforto após a sessão.</li>\n                    <li class=\"list__item\">A resposta varia conforme a pessoa e a causa do inchaço.</li>\n                    <li class=\"list__item\">Os efeitos podem ser temporários e não são garantidos.</li>\n                    <li class=\"list__item\">Procure avaliação de saúde para inchaço persistente, súbito ou sem explicação.</li>\n                </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "massagem-relaxante",
+      "page": "massagem-relaxante.html",
+      "title": "Massagem Relaxante",
+      "image": "img/massagemrelaxante.jpg",
+      "imageAlt": "Imagem ilustrativa de massagem relaxante",
+      "detailImageAlt": "Massagem relaxante",
+      "headerClass": "header-8",
+      "bodyClasses": [],
+      "summaryHtml": "Massagem com manobras suaves e ritmo contínuo, planejada para proporcionar um momento de\n                    relaxamento e bem-estar, respeitando o conforto de cada pessoa.",
+      "sections": [
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Descrição </h2>\n                <p class=\"paragraph\">A massagem relaxante utiliza manobras manuais suaves e contínuas para oferecer\n                    um momento de descanso e bem-estar. A pressão, o ritmo e as áreas trabalhadas são ajustados às\n                    preferências e ao conforto de cada pessoa. Não substitui avaliação ou tratamento de saúde.</p>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">A intensidade deve ser confortável e pode ser ajustada durante a sessão.</li>\n                    <li class=\"list__item\">Informe dores, lesões, alergias ou condições de saúde antes do atendimento.</li>\n                    <li class=\"list__item\">A duração e as áreas da massagem são combinadas previamente.</li>\n                </ul>"
+        },
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Como Funciona </h2>\n                <p class=\"paragraph\">Após uma breve conversa para identificar preferências e cuidados necessários,\n                    a pessoa se acomoda na maca. O profissional realiza movimentos lentos e ritmados na região\n                    combinada, usando creme ou óleo apropriado quando necessário. A pressão pode ser ajustada ou a\n                    sessão interrompida a qualquer momento.</p>"
+        },
+        {
+          "className": "tratamentos__description--text tratamentos__description--results",
+          "html": "<h2 class=\"heading-3\"> Resultados </h2>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">Pode favorecer uma sensação momentânea de relaxamento e conforto.</li>\n                    <li class=\"list__item\">As sensações são individuais e podem variar a cada atendimento.</li>\n                    <li class=\"list__item\">Não há promessa de tratar dores ou condições clínicas.</li>\n                    <li class=\"list__item\">Comunique qualquer desconforto durante ou após a massagem.</li>\n                </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "massagem-desportiva",
+      "page": "massagem-desportiva.html",
+      "title": "Massagem Desportiva",
+      "image": "img/massagemdesportiva.jpg",
+      "imageAlt": "Imagem ilustrativa de massagem desportiva",
+      "detailImageAlt": "Massagem desportiva",
+      "headerClass": "header-5",
+      "bodyClasses": [],
+      "summaryHtml": "Técnica manual direcionada às necessidades de pessoas fisicamente ativas, com manobras ajustadas\n                    ao objetivo e à tolerância individual. Não substitui avaliação de lesões ou dor persistente.",
+      "sections": [
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Descrição </h2>\n                <p class=\"paragraph\">A massagem desportiva é uma técnica manual adaptada às necessidades de pessoas\n                    fisicamente ativas. As manobras e a pressão são escolhidas conforme o momento da rotina de\n                    atividade física, as preferências e o conforto de cada pessoa. Não substitui avaliação de lesões\n                    ou dor persistente.</p>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">A técnica é personalizada e não deve provocar dor intensa.</li>\n                    <li class=\"list__item\">Informe sobre treino recente, desconfortos, lesões e condições de saúde.</li>\n                    <li class=\"list__item\">Em caso de lesão ou dor aguda, procure avaliação de um profissional de saúde.</li>\n                </ul>"
+        },
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Como Funciona </h2>\n                <p class=\"paragraph\">O atendimento começa com uma conversa sobre a atividade física praticada e as\n                    áreas de interesse. O profissional aplica manobras manuais adequadas à região e ajusta a pressão\n                    conforme a resposta da pessoa. A massagem pode ser realizada antes ou depois da atividade, de\n                    acordo com o objetivo combinado e a avaliação individual.</p>"
+        },
+        {
+          "className": "tratamentos__description--text tratamentos__description--results",
+          "html": "<h2 class=\"heading-3\"> Resultados </h2>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">Pode proporcionar sensação de relaxamento e conforto muscular temporário.</li>\n                    <li class=\"list__item\">A percepção varia conforme a pessoa, a técnica e o momento da atividade.</li>\n                    <li class=\"list__item\">Não previne nem trata lesões e não substitui orientação clínica ou esportiva.</li>\n                    <li class=\"list__item\">Comunique dor ou desconforto para que a pressão seja ajustada.</li>\n                </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "massagem-modeladora",
+      "page": "massagem-modeladora.html",
+      "title": "Massagem Modeladora",
+      "image": "img/massagemmodeladora.jpg",
+      "imageAlt": "Imagem ilustrativa de massagem modeladora",
+      "detailImageAlt": "Massagem modeladora",
+      "headerClass": "header-6",
+      "bodyClasses": [],
+      "summaryHtml": "Massagem com manobras firmes aplicadas em áreas definidas, com intensidade adaptada ao conforto.\n                    Pode causar vermelhidão temporária e não substitui hábitos saudáveis nem promove emagrecimento.",
+      "sections": [
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Descrição </h2>\n                <p class=\"paragraph\">A massagem modeladora utiliza manobras manuais mais firmes em áreas definidas\n                    do corpo. A pressão é adaptada à sensibilidade e ao conforto de cada pessoa. É um cuidado\n                    estético, não um método de emagrecimento, e não altera de forma permanente a gordura corporal.</p>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">A área e a intensidade são combinadas antes do atendimento.</li>\n                    <li class=\"list__item\">A massagem não deve causar dor intensa ou hematomas deliberadamente.</li>\n                    <li class=\"list__item\">Informe sobre irritações, varizes, dores ou outras condições de saúde.</li>\n                </ul>"
+        },
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Como Funciona </h2>\n                <p class=\"paragraph\">Depois de definir a região e verificar as condições da pele, o profissional\n                    aplica movimentos manuais firmes e ritmados, utilizando produto adequado para facilitar o\n                    deslizamento. A pressão é ajustada ao longo da sessão. Avise imediatamente se sentir dor,\n                    ardência ou desconforto excessivo.</p>"
+        },
+        {
+          "className": "tratamentos__description--text tratamentos__description--results",
+          "html": "<h2 class=\"heading-3\"> Resultados </h2>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">A pele pode ficar temporariamente avermelhada ou sensível após a massagem.</li>\n                    <li class=\"list__item\">A sensação e a aparência da região variam e podem ser passageiras.</li>\n                    <li class=\"list__item\">Não há garantia de redução de medidas ou emagrecimento.</li>\n                    <li class=\"list__item\">Mantenha expectativas realistas e siga as orientações recebidas.</li>\n                </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "massagem-pedras-quentes",
+      "page": "massagem-pedras-quentes.html",
+      "title": "Massagem com Pedras Quentes",
+      "image": "img/massagempedras.jpg",
+      "imageAlt": "Imagem ilustrativa de massagem com pedras quentes",
+      "detailImageAlt": "Massagem com pedras quentes",
+      "headerClass": "header-3",
+      "bodyClasses": [],
+      "summaryHtml": "Massagem relaxante que combina manobras manuais e pedras aquecidas a uma temperatura confortável,\n                    sempre verificadas pelo profissional antes do contato com a pele.",
+      "sections": [
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Descrição </h2>\n                <p class=\"paragraph\">A massagem com pedras quentes combina manobras manuais relaxantes com pedras\n                    aquecidas, usadas sobre ou junto ao corpo. O calor e a pressão são sempre ajustados ao conforto\n                    individual. A sessão deve ser adaptada ou evitada quando houver sensibilidade térmica ou condição\n                    que torne o calor inadequado.</p>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">A temperatura das pedras é verificada antes de encostá-las na pele.</li>\n                    <li class=\"list__item\">Informe alterações de sensibilidade, circulação ou condições de pele.</li>\n                    <li class=\"list__item\">O calor deve ser agradável, nunca causar ardor ou queimadura.</li>\n                </ul>"
+        },
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Como Funciona </h2>\n                <p class=\"paragraph\">Após uma conversa sobre preferências e cuidados, o profissional aquece as\n                    pedras próprias para massagem e testa cuidadosamente a temperatura. As pedras são aplicadas em\n                    áreas combinadas e podem ser usadas junto a manobras manuais. A temperatura e a pressão são\n                    verificadas durante toda a sessão; avise se sentir calor excessivo.</p>"
+        },
+        {
+          "className": "tratamentos__description--text tratamentos__description--results",
+          "html": "<h2 class=\"heading-3\"> Resultados </h2>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">Pode proporcionar relaxamento e sensação de aconchego durante a sessão.</li>\n                    <li class=\"list__item\">A experiência varia conforme a sensibilidade e as preferências de cada pessoa.</li>\n                    <li class=\"list__item\">Os efeitos de relaxamento são subjetivos e podem ser temporários.</li>\n                    <li class=\"list__item\">Interrompa o atendimento se o calor provocar ardor ou desconforto.</li>\n                </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "massagem-relaxante-vela-pes",
+      "page": "massagem-relaxante-vela-pes.html",
+      "title": "Massagem Relaxante com Vela nos Pés",
+      "image": "img/massagempes.jpg",
+      "imageAlt": "Imagem ilustrativa de massagem relaxante com vela nos pés",
+      "detailImageAlt": "Massagem relaxante com vela nos pés",
+      "headerClass": "header-10",
+      "bodyClasses": [],
+      "summaryHtml": "Cuidado relaxante para os pés que utiliza vela cosmética apropriada para massagem, derretida e\n                    testada em temperatura segura. Não se utiliza vela comum sobre a pele.",
+      "sections": [
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Descrição </h2>\n                <p class=\"paragraph\">Este cuidado combina massagem suave nos pés com vela cosmética formulada para\n                    uso na pele. O produto derretido é aplicado em temperatura confortável para hidratar e oferecer\n                    uma experiência relaxante. Não se utiliza vela comum, e o produto deve ser escolhido considerando\n                    a sensibilidade da pele.</p>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">É usada somente vela cosmética própria para massagem corporal.</li>\n                    <li class=\"list__item\">A temperatura é testada antes da aplicação nos pés.</li>\n                    <li class=\"list__item\">Informe alergias, irritações, feridas ou sensibilidade reduzida na região.</li>\n                </ul>"
+        },
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Como Funciona </h2>\n                <p class=\"paragraph\">Após a higienização e a verificação da pele, o profissional derrete uma vela\n                    cosmética adequada, confere a temperatura em uma área segura e aplica o produto nos pés com\n                    movimentos suaves. A pressão e a quantidade de produto são ajustadas ao conforto da pessoa.\n                    A sessão é interrompida se houver ardor, coceira ou desconforto.</p>"
+        },
+        {
+          "className": "tratamentos__description--text tratamentos__description--results",
+          "html": "<h2 class=\"heading-3\"> Resultados </h2>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">Os pés podem ficar macios e hidratados, conforme a resposta da pele ao produto.</li>\n                    <li class=\"list__item\">A sensação de relaxamento é subjetiva e pode ser temporária.</li>\n                    <li class=\"list__item\">O resultado cosmético varia conforme a condição da pele e os cuidados em casa.</li>\n                    <li class=\"list__item\">Suspenda o uso e procure orientação se notar irritação ou reação alérgica.</li>\n                </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "spa-dos-pes",
+      "page": "spa-dos-pes.html",
+      "title": "SPA dos Pés",
+      "image": "img/spapes.jpg",
+      "imageAlt": "Imagem ilustrativa de SPA dos pés",
+      "detailImageAlt": "SPA dos pés",
+      "headerClass": "header-11",
+      "bodyClasses": [],
+      "summaryHtml": "Ritual de cuidado dos pés que pode incluir higienização, imersão, esfoliação e hidratação,\n                    conforme o protocolo combinado e as necessidades da pessoa.",
+      "sections": [
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Descrição </h2>\n                <p class=\"paragraph\">O SPA dos Pés é um ritual de cuidado e conforto que pode incluir higienização,\n                    imersão, esfoliação, hidratação e massagem leve. As etapas e os produtos são escolhidos conforme\n                    o protocolo combinado e as condições da pele. Não substitui cuidados podológicos ou avaliação\n                    clínica quando necessários.</p>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">Os produtos e as etapas são adaptados à sensibilidade da pele.</li>\n                    <li class=\"list__item\">Informe alergias, feridas, irritações ou desconforto nos pés.</li>\n                    <li class=\"list__item\">Não são realizados procedimentos invasivos ou tratamento de alterações clínicas.</li>\n                </ul>"
+        },
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Como Funciona </h2>\n                <p class=\"paragraph\">A sessão pode começar com uma imersão breve e higienização dos pés. Conforme\n                    o serviço combinado, o profissional realiza esfoliação suave, aplica produtos hidratantes e\n                    finaliza com massagem leve. Os utensílios são higienizados entre atendimentos e qualquer etapa\n                    pode ser ajustada se causar desconforto.</p>"
+        },
+        {
+          "className": "tratamentos__description--text tratamentos__description--results",
+          "html": "<h2 class=\"heading-3\"> Resultados </h2>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">Os pés podem ficar com sensação de limpeza, maciez e hidratação após o cuidado.</li>\n                    <li class=\"list__item\">A experiência é voltada ao conforto e ao bem-estar, com resultados cosméticos variáveis.</li>\n                    <li class=\"list__item\">A hidratação pode precisar de manutenção na rotina diária de cuidados.</li>\n                    <li class=\"list__item\">Procure avaliação adequada se houver dor, ferida ou alteração persistente nos pés.</li>\n                </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "reflexologia",
+      "page": "reflexologia.html",
+      "title": "Reflexologia",
+      "image": "img/reflexologia.jpg",
+      "imageAlt": "Imagem ilustrativa de reflexologia",
+      "detailImageAlt": "Reflexologia",
+      "headerClass": "header-9",
+      "bodyClasses": [],
+      "summaryHtml": "Técnica de pressão e toque em áreas dos pés, realizada para promover relaxamento e bem-estar.\n                    Não diagnostica nem trata doenças ou condições de órgãos internos.",
+      "sections": [
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Descrição </h2>\n                <p class=\"paragraph\">A reflexologia é uma técnica manual que utiliza toques e pressão em diferentes\n                    áreas dos pés, proporcionando um momento de relaxamento. A sessão é ajustada à sensibilidade e\n                    às preferências da pessoa. A prática não diagnostica nem trata doenças e não substitui cuidados\n                    médicos ou podológicos.</p>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">A pressão é adaptada ao conforto e não deve causar dor intensa.</li>\n                    <li class=\"list__item\">Informe sobre lesões, feridas, irritações ou sensibilidade nos pés.</li>\n                    <li class=\"list__item\">A técnica não substitui avaliação profissional para sintomas persistentes.</li>\n                </ul>"
+        },
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\"> Como Funciona </h2>\n                <p class=\"paragraph\">A pessoa permanece sentada ou deitada, com os pés acessíveis e confortavelmente\n                    apoiados. O profissional aplica movimentos de toque e pressão em pontos e regiões dos pés,\n                    ajustando a intensidade durante o atendimento. A sessão pode ser interrompida ou adaptada a\n                    qualquer momento.</p>"
+        },
+        {
+          "className": "tratamentos__description--text tratamentos__description--results",
+          "html": "<h2 class=\"heading-3\"> Resultados </h2>\n\n                <ul class=\"list\">\n                    <li class=\"list__item\">Algumas pessoas relatam relaxamento e sensação de conforto após a sessão.</li>\n                    <li class=\"list__item\">As sensações são subjetivas e variam entre pessoas.</li>\n                    <li class=\"list__item\">Não há evidência de que a reflexologia trate doenças de órgãos internos.</li>\n                    <li class=\"list__item\">Procure um profissional de saúde para avaliar sintomas ou dores persistentes.</li>\n                </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "hidratacao-argila-parafina",
+      "page": "hidratacao-argila-parafina.html",
+      "title": "Hidratação com Argila e Parafina",
+      "image": "img/hidratacaoargila.jpg",
+      "imageAlt": "Imagem ilustrativa de hidratação com argila e parafina",
+      "detailImageAlt": "Hidratação com argila e parafina",
+      "headerClass": "header-8",
+      "bodyClasses": [
+        "hidratacao-argila-parafina"
+      ],
+      "summaryHtml": "Protocolo cosmético que combina máscara de argila e aplicação de parafina cosmética para cuidado\n                    da pele. A escolha dos produtos e a temperatura são avaliadas antes da aplicação.",
+      "sections": [
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\">Descrição</h2>\r\n                <p class=\"paragraph\">Cuidado cosmético que combina a aplicação de argila com hidratação por meio de\r\n                    parafina cosmética. Os produtos são selecionados de acordo com a região e as características da\r\n                    pele. Antes da sessão, o profissional deve verificar sensibilidades, alergias e se o uso de calor\r\n                    é adequado.</p>\r\n                <ul class=\"list\">\r\n                    <li class=\"list__item\">A argila e a parafina devem ser próprias para uso cosmético.</li>\r\n                    <li class=\"list__item\">A temperatura da parafina é verificada antes do contato com a pele.</li>\r\n                    <li class=\"list__item\">Informe alergias, irritações, feridas ou alterações de sensibilidade.</li>\r\n                </ul>"
+        },
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\">Como Funciona</h2>\r\n                <p class=\"paragraph\">A pele é higienizada e avaliada antes da aplicação. A argila cosmética é preparada\r\n                    e aplicada na área combinada; depois da remoção, pode ser utilizada parafina cosmética em\r\n                    temperatura confortável para auxiliar na hidratação. O profissional acompanha a pele durante todo\r\n                    o processo e interrompe a aplicação caso surja desconforto.</p>"
+        },
+        {
+          "className": "tratamentos__description--text tratamentos__description--results",
+          "html": "<h2 class=\"heading-3\">Resultados</h2>\r\n                <ul class=\"list\">\r\n                    <li class=\"list__item\">A pele pode apresentar sensação de maciez e hidratação após a sessão.</li>\r\n                    <li class=\"list__item\">A resposta varia de acordo com a pele e os produtos utilizados.</li>\r\n                    <li class=\"list__item\">O efeito cosmético pode ser temporário e depender dos cuidados diários.</li>\r\n                    <li class=\"list__item\">Suspenda o uso e procure orientação se notar irritação ou reação inesperada.</li>\r\n                </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "taping",
+      "page": "taping.html",
+      "title": "Taping",
+      "image": "img/taping.jpg",
+      "imageAlt": "Imagem ilustrativa de taping",
+      "detailImageAlt": "Taping",
+      "headerClass": "header-5",
+      "bodyClasses": [
+        "taping-page"
+      ],
+      "summaryHtml": "Aplicação de fita elástica sobre a pele como recurso complementar de suporte ou estímulo sensorial,\n                    definida conforme avaliação e objetivo individual.",
+      "sections": [
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\">Descrição</h2>\r\n                <p class=\"paragraph\">Taping é a aplicação de uma fita adesiva elástica sobre a pele, de acordo com\r\n                    uma técnica e um objetivo definidos após avaliação. A fita pode ser utilizada como recurso\r\n                    complementar de suporte ou estímulo sensorial. A indicação depende das necessidades e das\r\n                    características de cada pessoa; não substitui avaliação ou tratamento de saúde.</p>\r\n                <ul class=\"list\">\r\n                    <li class=\"list__item\">A aplicação é planejada para a região e o objetivo de cada atendimento.</li>\r\n                    <li class=\"list__item\">Informe alergias a adesivos, sensibilidade cutânea ou alterações na pele.</li>\r\n                    <li class=\"list__item\">A fita não deve ser aplicada sobre feridas ou pele irritada.</li>\r\n                </ul>"
+        },
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\">Como Funciona</h2>\r\n                <p class=\"paragraph\">O profissional conversa sobre o objetivo, verifica as condições da pele e\r\n                    seleciona a fita e a forma de aplicação adequadas. A pele é limpa e seca, e a fita é colocada\r\n                    sobre a região conforme a técnica escolhida, sem causar desconforto. O profissional orienta\r\n                    quanto ao tempo de uso e à remoção. Se houver coceira, ardor ou irritação, retire a fita com\r\n                    cuidado e procure orientação.</p>"
+        },
+        {
+          "className": "tratamentos__description--text tratamentos__description--results",
+          "html": "<h2 class=\"heading-3\">Resultados</h2>\r\n                <ul class=\"list\">\r\n                    <li class=\"list__item\">A sensação e a resposta à aplicação variam de pessoa para pessoa.</li>\r\n                    <li class=\"list__item\">O taping pode ser usado como complemento, mas não garante um resultado específico.</li>\r\n                    <li class=\"list__item\">A fita não substitui cuidados clínicos, exercícios ou tratamento recomendado.</li>\r\n                    <li class=\"list__item\">Suspenda o uso se notar reação na pele ou desconforto.</li>\r\n                </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "depilacao-cera",
+      "page": "depilacao-cera.html",
+      "title": "Depilação a Cera",
+      "image": "img/depilacaocera.jpg",
+      "imageAlt": "Imagem ilustrativa de depilação a cera",
+      "detailImageAlt": "Depilação a cera",
+      "headerClass": "header-5",
+      "bodyClasses": [
+        "depilacao-cera-page"
+      ],
+      "summaryHtml": "Remoção temporária dos pelos com cera cosmética, realizada na região combinada e com atenção à\n                    temperatura do produto e à sensibilidade da pele.",
+      "sections": [
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\">Descrição</h2>\r\n                <p class=\"paragraph\">A depilação a cera remove os pelos pela raiz em áreas combinadas com a pessoa\r\n                    atendida. O procedimento é realizado com produto adequado para uso cosmético e respeitando as\r\n                    condições e a sensibilidade da pele. A remoção é temporária, e o tempo para os pelos voltarem a\r\n                    crescer varia de pessoa para pessoa.</p>\r\n                <ul class=\"list\">\r\n                    <li class=\"list__item\">A região e o tipo de cera são definidos antes do atendimento.</li>\r\n                    <li class=\"list__item\">Informe sobre alergias, irritações, feridas ou sensibilidade na pele.</li>\r\n                    <li class=\"list__item\">A cera não deve ser aplicada sobre pele lesionada ou irritada.</li>\r\n                </ul>"
+        },
+        {
+          "className": "tratamentos__description--text",
+          "html": "<h2 class=\"heading-3\">Como Funciona</h2>\r\n                <p class=\"paragraph\">Após conversar sobre a região e verificar as condições da pele, o profissional\r\n                    higieniza e prepara a área. A cera é aplicada e removida cuidadosamente, conforme a técnica\r\n                    adequada ao local. A temperatura do produto é verificada antes da aplicação. Avise durante a\r\n                    sessão se sentir ardência, dor excessiva ou desconforto.</p>"
+        },
+        {
+          "className": "tratamentos__description--text tratamentos__description--results",
+          "html": "<h2 class=\"heading-3\">Resultados</h2>\r\n                <ul class=\"list\">\r\n                    <li class=\"list__item\">A pele pode ficar temporariamente avermelhada ou sensível após a sessão.</li>\r\n                    <li class=\"list__item\">A remoção dos pelos é temporária e o ritmo de crescimento varia.</li>\r\n                    <li class=\"list__item\">A resposta da pele e o resultado podem variar de pessoa para pessoa.</li>\r\n                    <li class=\"list__item\">Siga os cuidados pós-procedimento orientados pelo profissional.</li>\r\n                </ul>"
+        }
+      ]
+    }
+  ]
+}

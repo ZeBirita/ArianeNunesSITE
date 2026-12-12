@@ -1,0 +1,43 @@
+<a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+<nav class="navbar" aria-label="Navegação principal">
+    <ul class="nav" id="primary-navigation">
+        <li class="nav__brand">
+            <a class="navbar__logo" href="index.html" aria-label="Ir para a página inicial">
+                <img src="img/ArianeLOGOsemfundo.png" alt="Logo Ariane Nunes" width="{{logoWidth}}" height="{{logoHeight}}"
+                    class="navbar__img navbar__section">
+            </a>
+        </li>
+        <li class="nav__item nav__item--1">
+            <a class="nav__link" href="index.html" {{homeCurrent}}>
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-home"></use>
+                </svg>
+                Início
+            </a>
+        </li>
+        <li class="nav__item nav__item--2">
+            <a class="nav__link" href="tratamentos.html" {{treatmentsCurrent}}>
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-lab"></use>
+                </svg>
+                Tratamentos
+            </a>
+        </li>
+        <li class="nav__item nav__item--3">
+            <a class="nav__link" href="fale-conosco.html" {{contactCurrent}}>
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-clipboard"></use>
+                </svg>
+                Fale Conosco
+            </a>
+        </li>
+        <li class="nav__item nav__item--4">
+            <button class="nav__link" id="menu-event" type="button" aria-label="Abrir menu"
+                aria-controls="primary-navigation" aria-expanded="false">
+                <svg class="nav__svg nav__svg--menu" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-menu"></use>
+                </svg>
+            </button>
+        </li>
+    </ul>
+</nav>

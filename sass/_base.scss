@@ -20,7 +20,7 @@
 
 $bp-largest: 75em;
 $bp-900: 56.25em;
-$bp-700: 43.75em;
+$bp-720: 45em;
 $bp-620: 38.75em;
 $bp-500: 31.25em;
 $bp-450: 28.125em;
@@ -46,19 +46,19 @@ html {
     }
 
     @media only screen and (max-width: $bp-900) {
-        font-size: 48%; //7.68px;
+        font-size: 55%;
     }
 
-    @media only screen and (max-width: $bp-700) {
-        font-size: 41%; //6.56px;
+    @media only screen and (max-width: $bp-720) {
+        font-size: 62.5%;
 
         .features__btn {
             grid-column: auto;
         }
     }
 
-    @media only screen and (max-width: $bp-620) {
-        font-size: 36%; //5.76px
+    @media only screen and (max-width: $bp-720) {
+        font-size: 62.5%;
 
         .navbar .nav .nav__item--1,
         .nav__item--2,
@@ -110,7 +110,7 @@ html {
         }
 
         .navbar .nav .nav__item--4 {
-            grid-column: 5 / 6;
+            grid-column: 2 / 3;
         }
 
         .navbar.responsive .nav .nav__item {
@@ -129,7 +129,7 @@ html {
     }
 
     @media only screen and (max-width: $bp-500) {
-        font-size: 30%; //4.8px
+        font-size: 62.5%;
 
         .container-2 {
             grid-template-rows: min-content 29vh;
@@ -137,7 +137,7 @@ html {
     }
 
     @media only screen and (max-width: $bp-450) {
-        font-size: 27%; //4.32px
+        font-size: 62.5%;
 
         .capa__btn {
             font-size: 3rem;
@@ -145,7 +145,7 @@ html {
     }
 
     @media only screen and(max-width: $bp-400) {
-        font-size: 23%; //3.68px
+        font-size: 62.5%;
 
         .features {
             grid-template-columns: repeat(auto-fit, minmax(42rem, 1fr));
@@ -179,4 +179,10 @@ body {
     display: grid;
     grid-template-rows: min-content 25vh;
     grid-template-columns: [full-start] minmax(6rem, 1fr) [center-start] repeat(8, [col-start] minmax(min-content, 14rem) [col-end]) [center-end] minmax(6rem, 1fr) [full-end];
+}
+
+@supports (height: 100svh) {
+    .container {
+        grid-template-rows: min-content 100svh;
+    }
 }

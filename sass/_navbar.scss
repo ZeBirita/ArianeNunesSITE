@@ -17,11 +17,15 @@
     list-style: none;
 
     display: grid;
-    grid-template-columns: repeat(5, minmax(15rem, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
 
 
     height: 8vh;
     align-items: center;
+
+    &__brand {
+        list-style: none;
+    }
 
     &__item {
         width: 100%;
@@ -42,6 +46,13 @@
         display: block;
         padding: 1rem;
         transition: all .2s;
+    }
+
+    button.nav__link {
+        border: 0;
+        background: transparent;
+        font-family: inherit;
+        cursor: pointer;
     }
 
     &__link:hover {

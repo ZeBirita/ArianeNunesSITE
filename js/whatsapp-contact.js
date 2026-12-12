@@ -1,22 +1,16 @@
 const contactForm = document.querySelector('.contato__formulario');
+const siteData = window.SITE_DATA;
+
+if (!siteData || !siteData.contact || !Array.isArray(siteData.treatments)) {
+  throw new Error('Dados compartilhados do site não foram carregados.');
+}
 
 if (contactForm) {
-  const treatmentNames = [
-    'REIKE',
-    'Drenagem Linfática',
-    'Massagem Relaxante',
-    'Massagem Desportiva',
-    'Massagem Modeladora',
-    'Massagem com Pedras Quentes',
-    'Massagem Relaxante com Vela nos Pés',
-    'SPA dos Pés',
-    'Reflexologia',
-    'Hidratação com Argila e Parafina',
-    'Taping',
-    'Depilação a Cera',
-  ];
+  const treatmentNames = siteData.treatments.map(({ title }) => title);
   const requestedTreatment = new URLSearchParams(window.location.search).get('tratamento');
   const messageField = contactForm.elements.mensagem;
+
+  messageField.value = siteData.contact.whatsappContactMessage;
 
   if (requestedTreatment && treatmentNames.includes(requestedTreatment)) {
     messageField.value = `Olá! Gostaria de agendar uma sessão de ${requestedTreatment}. Poderiam me informar os horários disponíveis?`;
@@ -36,6 +30,6 @@ if (contactForm) {
       `Mensagem: ${formData.get('mensagem')}`,
     ].join('\n');
 
-    window.location.assign(`https://wa.me/351910526079?text=${encodeURIComponent(message)}`);
+    window.location.assign(`${siteData.contact.whatsappUrl}?text=${encodeURIComponent(message)}`);
   });
 }

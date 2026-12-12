@@ -7,83 +7,106 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/site-layout.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i|Nunito:300,300i" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700&display=swap" rel="stylesheet">
     <link rel="shortcut icon" href="#" type="image/png">
     <title>Fale Conosco</title>
 </head>
 
-<body class="container-3">
-    <nav class="navbar">
-
-        <ul class="nav">
+<body>
+    <!-- SITE_NAV_START -->
+<a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+<nav class="navbar" aria-label="Navegação principal">
+    <ul class="nav" id="primary-navigation">
+        <li class="nav__brand">
             <a class="navbar__logo" href="index.html" aria-label="Ir para a página inicial">
-                <img src="img/ArianeLOGOsemfundo.png" alt="Logo clinica"
-                    class="navbar__img navbar__section">
+                <img src="img/ArianeLOGOsemfundo.png" alt="Logo Ariane Nunes"
+                    class="navbar__img navbar__section" width="774" height="232">
             </a>
-            <li class="nav__item nav__item--1">
-                <a class="nav__link" href="index.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-home"></use>
-                    </svg>
-                    Início
-                </a>
-            </li>
-            <li class="nav__item nav__item--2">
-                <a class="nav__link" href="tratamentos.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-lab"></use>
-                    </svg>
-                    Tratamentos
-                </a>
-            </li>
-            <li class="nav__item nav__item--3">
-                <a class="nav__link" href="fale-conosco.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-clipboard"></use>
-                    </svg>
-                    Fale Conosco
-                </a>
-            </li>
+        </li>
+        <li class="nav__item nav__item--1">
+            <a class="nav__link" href="index.html" >
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-home"></use>
+                </svg>
+                Início
+            </a>
+        </li>
+        <li class="nav__item nav__item--2">
+            <a class="nav__link" href="tratamentos.html" >
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-lab"></use>
+                </svg>
+                Tratamentos
+            </a>
+        </li>
+        <li class="nav__item nav__item--3">
+            <a class="nav__link" href="fale-conosco.html" aria-current="page">
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-clipboard"></use>
+                </svg>
+                Fale Conosco
+            </a>
+        </li>
+        <li class="nav__item nav__item--4">
+            <button class="nav__link" id="menu-event" type="button" aria-label="Abrir menu"
+                aria-controls="primary-navigation" aria-expanded="false">
+                <svg class="nav__svg nav__svg--menu" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-menu"></use>
+                </svg>
+            </button>
+        </li>
+    </ul>
+</nav>
 
-            <li class="nav__item nav__item--4">
-                <a class="nav__link" id="menu-event">
-                    <svg class="nav__svg nav__svg--menu">
-                        <use xlink:href="img/symbol-defs.svg#icon-menu"></use>
-                    </svg>
-                </a>
-            </li>
-        </ul>
-    </nav>
+<!-- SITE_NAV_END -->
 
+    <main class="container-3 contact-page" id="main-content">
     <div class="contato">
 
         <div class="contato__headings">
-            <h2 class="heading-2">Fale Conosco</h2>
-            <h4 class="heading-4">Tem alguma dúvida, crítica ou sugestão?</h4>
+            <h1 class="heading-2">Fale Conosco</h1>
+            <h2 class="heading-4">Tem alguma dúvida, crítica ou sugestão?</h2>
         </div>
 
 
         <form class="contato__formulario">
-            <p class="paragraph">Nome Completo</p>
-            <input type="text" name="nome" placeholder="Ana Santos" autocomplete="name" required>
-            <p class="paragraph">E-Mail</p>
-            <input type="email" name="email" placeholder="ana.santos@site.com" autocomplete="email" required>
-            <p class="paragraph">Telefone</p>
-            <input type="tel" name="telefone" placeholder="Ex: +351 111 222 333" autocomplete="tel">
-            <p class="paragraph">Mensagem</p>
-            <textarea name="mensagem" cols="5" rows="5" required></textarea>
+            <label class="paragraph" for="contact-name">Nome Completo</label>
+            <input id="contact-name" type="text" name="nome" placeholder="Ana Santos" autocomplete="name" required>
+            <label class="paragraph" for="contact-email">E-mail</label>
+            <input id="contact-email" type="email" name="email" placeholder="ana.santos@site.com" autocomplete="email" required>
+            <label class="paragraph" for="contact-phone">Telefone</label>
+            <input id="contact-phone" type="tel" name="telefone" placeholder="Ex: +351 111 222 333" autocomplete="tel">
+            <label class="paragraph" for="contact-message">Mensagem</label>
+            <textarea id="contact-message" name="mensagem" cols="5" rows="5" required></textarea>
 
             <input type="submit" value="Enviar" class="btn contato__formulario--btn">
         </form>
 
     </div>
 
+    </main>
     <footer class="footer">
-
+        <nav class="footer__links" aria-label="Redes sociais e contato">
+            <a href="https://www.instagram.com/ariane.aestetica/" data-site-link="instagram" target="_blank" rel="noopener noreferrer"
+                aria-label="Instagram de Ariane Nunes">
+                <svg aria-hidden="true">
+                    <use xlink:href="img/site-icons.svg#icon-instagram"></use>
+                </svg>
+            </a>
+            <a href="https://wa.me/351910526079?text=Ol%C3%A1%21+Estou+vindo+do+site+e+gostaria+de+saber+mais+sobre+os+tratamentos." data-site-link="whatsapp-contact" target="_blank" rel="noopener noreferrer"
+                aria-label="WhatsApp de Ariane Nunes">
+                <svg aria-hidden="true">
+                    <use xlink:href="img/site-icons.svg#icon-whatsapp"></use>
+                </svg>
+            </a>
+        </nav>
     </footer>
 
     <script src="js/functions.js"></script>
+    <script src="js/site-data.js"></script>
     <script src="js/whatsapp-contact.js"></script>
 </body>
 

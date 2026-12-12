@@ -5,6 +5,7 @@ icomoon.zip
 /css/style.prefix.css
 *.svg
 !img/symbol-defs.svg
+!img/site-icons.svg
 !img/SVG/home.svg
 !img/SVG/lab.svg
 !img/SVG/clipboard.svg

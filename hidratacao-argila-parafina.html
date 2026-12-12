@@ -1,72 +1,80 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/tratamento-images.css">
     <link rel="stylesheet" href="css/site-layout.css">
+    <link rel="stylesheet" href="css/tratamento-images.css">
     <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i|Nunito:300,300i" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700&display=swap" rel="stylesheet">
     <link rel="shortcut icon" href="#" type="image/png">
     <title>Hidratação com Argila e Parafina</title>
 </head>
-
-<body class="container-3 hidratacao-argila-parafina">
-    <nav class="navbar">
-        <ul class="nav">
-            <a class="navbar__logo" href="index.html" aria-label="Ir para a página inicial">
-                <img src="img/ArianeLOGOsemfundo.png" alt="Logo da clínica" class="navbar__img navbar__section">
-            </a>
+<body>
+    <!-- SITE_NAV_START -->
+    <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+    <nav class="navbar" aria-label="Navegação principal">
+        <ul class="nav" id="primary-navigation">
+            <li class="nav__brand">
+                <a class="navbar__logo" href="index.html" aria-label="Ir para a página inicial">
+                    <img src="img/ArianeLOGOsemfundo.png" alt="Logo Ariane Nunes"
+                        class="navbar__img navbar__section" width="774" height="232">
+                </a>
+            </li>
             <li class="nav__item nav__item--1">
-                <a class="nav__link" href="index.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-home"></use>
+                <a class="nav__link" href="index.html" >
+                    <svg class="nav__svg" aria-hidden="true">
+                        <use href="img/site-icons.svg#icon-home"></use>
                     </svg>
                     Início
                 </a>
             </li>
             <li class="nav__item nav__item--2">
-                <a class="nav__link" href="tratamentos.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-lab"></use>
+                <a class="nav__link" href="tratamentos.html" aria-current="page">
+                    <svg class="nav__svg" aria-hidden="true">
+                        <use href="img/site-icons.svg#icon-lab"></use>
                     </svg>
                     Tratamentos
                 </a>
             </li>
             <li class="nav__item nav__item--3">
-                <a class="nav__link" href="fale-conosco.html">
-                    <svg class="nav__svg">
-                        <use xlink:href="img/symbol-defs.svg#icon-clipboard"></use>
+                <a class="nav__link" href="fale-conosco.html" >
+                    <svg class="nav__svg" aria-hidden="true">
+                        <use href="img/site-icons.svg#icon-clipboard"></use>
                     </svg>
                     Fale Conosco
                 </a>
             </li>
             <li class="nav__item nav__item--4">
-                <a class="nav__link" id="menu-event">
-                    <svg class="nav__svg nav__svg--menu">
-                        <use xlink:href="img/symbol-defs.svg#icon-menu"></use>
+                <button class="nav__link" id="menu-event" type="button" aria-label="Abrir menu"
+                    aria-controls="primary-navigation" aria-expanded="false">
+                    <svg class="nav__svg nav__svg--menu" aria-hidden="true">
+                        <use href="img/site-icons.svg#icon-menu"></use>
                     </svg>
-                </a>
+                </button>
             </li>
         </ul>
     </nav>
-
-    <header class="header-8">
-        <h2 class="heading-2 header-8__h2">Hidratação com Argila e Parafina</h2>
-    </header>
-
-    <section class="tratamentos">
-        <div class="tratamentos__description">
-            <div class="tratamentos__visual">
-                <img src="img/hidratacaoargila.jpg" alt="Hidratação com argila e parafina" class="tratamentos__img">
-                <a href="fale-conosco.html?tratamento=Hidrata%C3%A7%C3%A3o%20com%20Argila%20e%20Parafina" class="btn-link tratamentos__btn">Agende Uma Sessão</a>
-            </div>
+    <!-- SITE_NAV_END -->
+    <main class="container-3 treatment-page hidratacao-argila-parafina" id="main-content">
+        <header class="header-8">
+            <h1 class="heading-2 header-8__h2">Hidratação com Argila e Parafina</h1>
+        </header>
+        <section class="tratamentos" aria-label="Informações sobre Hidratação com Argila e Parafina">
+            <div class="tratamentos__description">
+                <div class="tratamentos__visual">
+                    <img src="img/hidratacaoargila.jpg" alt="Hidratação com argila e parafina" class="tratamentos__img"
+                        loading="lazy" decoding="async" width="800" height="600">
+                    <a href="fale-conosco.html?tratamento=Hidrata%C3%A7%C3%A3o%20com%20Argila%20e%20Parafina"
+                        class="btn-link tratamentos__btn">Agende Uma Sessão</a>
+                </div>
 
             <div class="tratamentos__description--text">
-                <h3 class="heading-3">Descrição</h3>
+                <h2 class="heading-3">Descrição</h2>
                 <p class="paragraph">Cuidado cosmético que combina a aplicação de argila com hidratação por meio de
                     parafina cosmética. Os produtos são selecionados de acordo com a região e as características da
                     pele. Antes da sessão, o profissional deve verificar sensibilidades, alergias e se o uso de calor
@@ -79,7 +87,7 @@
             </div>
 
             <div class="tratamentos__description--text">
-                <h3 class="heading-3">Como Funciona</h3>
+                <h2 class="heading-3">Como Funciona</h2>
                 <p class="paragraph">A pele é higienizada e avaliada antes da aplicação. A argila cosmética é preparada
                     e aplicada na área combinada; depois da remoção, pode ser utilizada parafina cosmética em
                     temperatura confortável para auxiliar na hidratação. O profissional acompanha a pele durante todo
@@ -87,7 +95,7 @@
             </div>
 
             <div class="tratamentos__description--text tratamentos__description--results">
-                <h3 class="heading-3">Resultados</h3>
+                <h2 class="heading-3">Resultados</h2>
                 <ul class="list">
                     <li class="list__item">A pele pode apresentar sensação de maciez e hidratação após a sessão.</li>
                     <li class="list__item">A resposta varia de acordo com a pele e os produtos utilizados.</li>
@@ -95,11 +103,25 @@
                     <li class="list__item">Suspenda o uso e procure orientação se notar irritação ou reação inesperada.</li>
                 </ul>
             </div>
-        </div>
-    </section>
-
-    <footer class="footer"></footer>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <nav class="footer__links" aria-label="Redes sociais e contato">
+            <a href="https://www.instagram.com/ariane.aestetica/" data-site-link="instagram" target="_blank" rel="noopener noreferrer"
+                aria-label="Instagram de Ariane Nunes">
+                <svg aria-hidden="true">
+                    <use xlink:href="img/site-icons.svg#icon-instagram"></use>
+                </svg>
+            </a>
+            <a href="https://wa.me/351910526079?text=Ol%C3%A1%21+Estou+vindo+do+site+e+gostaria+de+saber+mais+sobre+os+tratamentos." data-site-link="whatsapp-contact" target="_blank" rel="noopener noreferrer"
+                aria-label="WhatsApp de Ariane Nunes">
+                <svg aria-hidden="true">
+                    <use xlink:href="img/site-icons.svg#icon-whatsapp"></use>
+                </svg>
+            </a>
+        </nav>
+    </footer>
     <script src="js/functions.js"></script>
 </body>
-
 </html>

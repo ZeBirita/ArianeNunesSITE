@@ -13,7 +13,10 @@ Site institucional da Ariane Nunes, dedicado à apresentação de tratamentos de
 - **Galeria expansível:** o álbum começa em formato compacto e revela uma grade de nove fotos ao ser aberto. Cada foto pode ser ampliada em um lightbox com navegação anterior/próxima; o diálogo pode ser fechado por botão, clique fora ou tecla `Esc`. O álbum informa seu estado com atributos ARIA, mantém o foco do teclado e as imagens usam carregamento sob demanda.
 - **Informações da clínica:** endereço em Portimão, mapa incorporado do Google Maps e links para WhatsApp e Instagram.
 - **Navegação responsiva:** menu adaptado para celular e navegação fixa. Nos cards de tratamentos da página inicial, as legendas alternam automaticamente no celular; esse ciclo é desativado quando o sistema solicita movimento reduzido.
-- **Animações e acessibilidade:** animações de entrada com AOS nas páginas inicial e de catálogo, foco visível para controles e suporte a `prefers-reduced-motion` na galeria e na alternância dos cards.
+- **Acessibilidade:** navegação por teclado com botão de menu nomeado e estado ARIA, atalho para o conteúdo principal, campos de formulário associados a rótulos, landmarks e foco visível.
+- **Animações e acessibilidade:** animações de entrada com AOS nas páginas inicial e de catálogo, com movimento reduzido respeitado também nas animações de entrada e na alternância dos cards.
+- **Conteúdo compartilhado:** os 12 tratamentos e as informações de contato são mantidos em uma única fonte de dados; um gerador atualiza as páginas HTML estáticas, a navegação e os dados usados pelo formulário.
+- **Carregamento de imagens:** as imagens do catálogo são carregadas sob demanda, reservam espaço com dimensões intrínsecas e a imagem de cabeçalho do catálogo foi redimensionada e comprimida.
 - **Metadados de compartilhamento:** a página inicial inclui descrição, Open Graph e Twitter Card.
 
 O agendamento é iniciado por contato no WhatsApp; o projeto não inclui calendário de reservas, processamento de pagamentos ou backend próprio.
@@ -48,10 +51,10 @@ A galeria expande na própria página por meio de uma transição de grade e res
 - **HTML5** para páginas estáticas multipágina.
 - **CSS3 e Sass/SCSS** para layout, temas, breakpoints e animações.
 - **JavaScript sem framework** para menu, alternância de legendas, galeria/lightbox e envio do formulário ao WhatsApp.
-- **AOS 2.3.1** para animações de entrada nas páginas inicial e de tratamentos.
+- **AOS 2.3.4** para animações de entrada nas páginas inicial e de tratamentos.
 - **Google Fonts** para tipografia e **Google Maps Embed** para localização.
-- **Sprite SVG** local (`img/symbol-defs.svg`) para os ícones.
-- **Node.js/npm** para compilar SCSS, aplicar autoprefixer e executar ESLint.
+- **Sprite SVG** local reduzido (`img/site-icons.svg`) para os ícones usados pelo site.
+- **Node.js/npm** para gerar as páginas estáticas, compilar SCSS, aplicar autoprefixer e executar ESLint.
 
 Não há framework de interface, Tailwind, bundler, roteador de aplicação ou configuração de variáveis de ambiente.
 
@@ -63,6 +66,12 @@ Não há framework de interface, Tailwind, bundler, roteador de aplicação ou c
 ├── tratamentos.html              # Catálogo dos tratamentos
 ├── fale-conosco.html             # Formulário de contato
 ├── *.html                        # Páginas individuais dos tratamentos
+├── data/
+│   └── site-content.json         # Fonte central dos tratamentos e contatos
+├── templates/
+│   └── site-nav.html             # Modelo da navegação compartilhada
+├── scripts/
+│   └── generate-site.js          # Gera páginas, navegação e dados compartilhados
 ├── css/
 │   ├── style.css                 # Folha principal carregada pelas páginas
 │   ├── style.comp.css            # CSS compilado a partir do Sass
@@ -76,9 +85,10 @@ Não há framework de interface, Tailwind, bundler, roteador de aplicação ou c
 ├── js/
 │   ├── functions.js              # Menu, navegação e legendas dos cards
 │   ├── gallery.js                # Expansão da galeria e lightbox
+│   ├── site-data.js               # Dados do site gerados para uso no navegador
 │   ├── whatsapp-contact.js       # Formulário e redirecionamento ao WhatsApp
 │   └── popup.js                  # Código legado de popup, não carregado pela página inicial
-├── img/                          # Fotografias, sprite de ícones e arquivos de demonstração
+├── img/                          # Fotografias e sprite reduzido de ícones
 ├── package.json                  # Scripts e dependências de desenvolvimento
 ├── package-lock.json             # Versões travadas das dependências npm
 └── CNAME                         # Domínio personalizado: arianenunes.com
@@ -112,6 +122,7 @@ Comandos disponíveis em `package.json`:
 
 | Comando | O que faz |
 | --- | --- |
+| `npm run generate:site` | Gera as páginas de tratamentos, navegação compartilhada e `js/site-data.js` a partir de `data/site-content.json` e `templates/site-nav.html`. |
 | `npm start` | Inicia o observador de Sass (`sass/main.scss` → `css/style.css`). Não inicia um servidor web. |
 | `npm run build:css` | Compila o Sass, aplica autoprefixer e gera a folha CSS comprimida usada pelo site. |
 | `npm run compile:sass` | Compila `sass/main.scss` para `css/style.comp.css`. |
@@ -129,13 +140,14 @@ Para publicar pelo GitHub Pages, configure a fonte de publicação nas configura
 
 ## Onde atualizar o conteúdo
 
-- **Textos, páginas e links internos:** edite os arquivos HTML correspondentes na raiz.
-- **Catálogo e cartões da página inicial:** `tratamentos.html` e `index.html`.
+- **Tratamentos, descrições, imagens e contatos:** edite `data/site-content.json` e execute `npm run generate:site`. As páginas individuais e o catálogo são arquivos estáticos gerados; evite editar esses arquivos diretamente.
+- **Navegação compartilhada:** edite `templates/site-nav.html` e execute `npm run generate:site`.
+- **Conteúdo específico da página inicial e da galeria:** `index.html`.
 - **Galeria:** atualize as imagens `img/gallery-*.jpg` e a marcação em `index.html`. Se alterar a quantidade de fotos, atualize também o contador exibido no card.
-- **Fotos dos tratamentos:** arquivos em `img/` referenciados nas páginas e em `sass/_features.scss`.
+- **Fotos dos tratamentos:** arquivos em `img/` referenciados por `data/site-content.json` e em `sass/_features.scss`.
 - **Estilos globais:** edite os módulos em `sass/` e execute `npm run build:css`. Os estilos específicos e recentes da galeria, layout e agendamento ficam em arquivos separados em `css/`.
-- **Contato e WhatsApp:** atualize os dados exibidos em `index.html` e o número de destino usado por `js/whatsapp-contact.js`.
-- **Agendamento pré-preenchido:** os links dos tratamentos passam o nome pela query string; a lista de nomes aceitos também está em `js/whatsapp-contact.js`.
-- **Localização e Instagram:** atualize o iframe do mapa e os links correspondentes em `index.html`.
+- **Contato e WhatsApp:** atualize os dados em `data/site-content.json`; o gerador sincroniza os links exibidos e o destino usado pelo formulário.
+- **Agendamento pré-preenchido:** os links gerados passam o nome do tratamento pela query string; a lista de nomes aceitos vem da mesma fonte de dados.
+- **Localização:** atualize o iframe do mapa em `index.html`; o endereço textual fica em `data/site-content.json`.
 
 As fontes, AOS e o mapa são carregados de serviços externos; sua disponibilidade depende de conexão à internet. O formulário encaminha os dados preenchidos para uma conversa do WhatsApp e não armazena as informações no site.
