@@ -12,6 +12,7 @@ Site institucional da Ariane Nunes, dedicado à apresentação de tratamentos de
 - **Contato e agendamento pelo WhatsApp:** o formulário coleta nome, e-mail, telefone e mensagem e prepara uma conversa no WhatsApp. Os botões de agendamento dos tratamentos abrem o formulário com uma mensagem inicial preenchida.
 - **Galeria expansível:** o álbum começa em formato compacto e revela uma grade de nove fotos ao ser aberto. Cada foto pode ser ampliada em um lightbox com navegação anterior/próxima; o diálogo pode ser fechado por botão, clique fora ou tecla `Esc`. O álbum informa seu estado com atributos ARIA, mantém o foco do teclado e as imagens usam carregamento sob demanda.
 - **Informações da clínica:** endereço em Portimão, mapa incorporado do Google Maps e links para WhatsApp e Instagram.
+- **Privacidade:** páginas legais ligadas no rodapé e escolha para carregar Google Fonts e o mapa Google Maps. A preferência pode ser alterada no rodapé e é guardada no navegador por 180 dias. Os textos legais e as condições comerciais devem ser revistos por profissional jurídico em Portugal antes da publicação.
 - **Navegação responsiva:** menu adaptado para celular e navegação fixa. Os nomes dos tratamentos permanecem visíveis nos cards, sem depender de hover ou alternância automática.
 - **Acessibilidade:** navegação por teclado com botão de menu nomeado e estado ARIA, atalho para o conteúdo principal, campos de formulário associados a rótulos, landmarks e foco visível.
 - **Animações e acessibilidade:** microinterações CSS discretas respeitam a preferência por movimento reduzido.
@@ -86,8 +87,7 @@ Não há framework de interface, Tailwind, bundler, roteador de aplicação ou c
 │   ├── functions.js              # Menu, navegação e legendas dos cards
 │   ├── gallery.js                # Expansão da galeria e lightbox
 │   ├── site-data.js               # Dados do site gerados para uso no navegador
-│   ├── whatsapp-contact.js       # Formulário e redirecionamento ao WhatsApp
-│   └── popup.js                  # Código legado de popup, não carregado pela página inicial
+│   └── whatsapp-contact.js       # Formulário e redirecionamento ao WhatsApp
 ├── img/                          # Fotografias e sprite reduzido de ícones
 ├── package.json                  # Scripts e dependências de desenvolvimento
 ├── package-lock.json             # Versões travadas das dependências npm
@@ -127,6 +127,7 @@ Comandos disponíveis em `package.json`:
 | `npm run build:css` | Compila o Sass, aplica autoprefixer e gera a folha CSS comprimida usada pelo site. |
 | `npm run compile:sass` | Compila `sass/main.scss` para `css/style.comp.css`. |
 | `npm run lint` | Executa ESLint nos arquivos do projeto. |
+| `node --test tests/privacy-preferences.test.js` | Verifica as escolhas de privacidade com o executor de testes do Node.js (Node 18 ou superior). |
 
 Não há scripts `dev`, `build` ou `preview` para servir o site. Para desenvolver, mantenha o servidor HTTP local e, se necessário, o observador Sass em terminais separados.
 
@@ -150,4 +151,4 @@ Para publicar pelo GitHub Pages, configure a fonte de publicação nas configura
 - **Agendamento pré-preenchido:** os links gerados passam o nome do tratamento pela query string; a lista de nomes aceitos vem da mesma fonte de dados.
 - **Localização:** atualize o iframe do mapa em `index.html`; o endereço textual fica em `data/site-content.json`.
 
-As fontes e o mapa são carregados de serviços externos; sua disponibilidade depende de conexão à internet. O formulário encaminha os dados preenchidos para uma conversa do WhatsApp e não armazena as informações no site.
+As fontes e o mapa são carregados de serviços externos apenas após autorização; sua disponibilidade depende de conexão à internet. O formulário prepara os dados preenchidos para envio por WhatsApp ou SMS e não armazena as informações no site. Para alterar a informação das páginas legais, edite os quatro arquivos HTML legais na raiz; o gerador atualiza sua navegação e rodapé a partir dos modelos compartilhados.

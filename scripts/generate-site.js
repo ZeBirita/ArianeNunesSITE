@@ -8,6 +8,12 @@ const content = JSON.parse(read('data/site-content.json'));
 const navigationTemplate = read('templates/site-nav.html');
 const footerTemplate = read('templates/site-footer.html');
 const iconNames = ['home', 'lab', 'clipboard', 'menu', 'whatsapp', 'location', 'instagram'];
+const legalPages = [
+  'politica-de-privacidade.html',
+  'politica-de-cookies.html',
+  'termos-e-condicoes.html',
+  'reclamacoes-e-litigios.html',
+];
 
 if (!Array.isArray(content.treatments) || content.treatments.length !== 12) {
   throw new Error('Expected exactly 12 treatment entries in data/site-content.json.');
@@ -156,15 +162,12 @@ ${treatment.ritualSteps.map(({ title, description }, index) => `                
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/site-layout.css">
     <link rel="stylesheet" href="css/tratamento-images.css">
     <link rel="stylesheet" href="css/redesign.css">
-    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700&display=swap" rel="stylesheet">
     <meta name="description" content="${treatment.summaryHtml.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim()}">
     <title>${treatment.title} | Ariane Nunes</title>
 </head>
@@ -264,6 +267,13 @@ function generateTreatmentPages() {
   });
 }
 
+function updateLegalPages() {
+  legalPages.forEach(file => {
+    const html = replaceFooter(replaceNavigation(read(file), '', file), file);
+    write(file, addImageDimensions(updateContactLinks(html)));
+  });
+}
+
 function generateRuntimeData() {
   const runtimeData = {
     contact: content.contact,
@@ -283,6 +293,7 @@ function updateIconReferences() {
 createIconSprite();
 generateRootPages();
 generateTreatmentPages();
+updateLegalPages();
 generateRuntimeData();
 updateIconReferences();
 console.log(`Generated ${content.treatments.length} treatment pages, shared navigation, site data, and ${iconNames.length} SVG icons.`);

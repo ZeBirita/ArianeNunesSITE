@@ -17,10 +17,8 @@
   "author": "Isaque Garcia",
   "license": "ISC",
   "devDependencies": {
-    "aos": "^2.3.4",
     "autoprefixer": "^7.1.4",
     "babel-eslint": "^9.0.0",
-    "concat": "^1.0.3",
     "eslint": "^5.14.1",
     "eslint-config-airbnb": "^17.1.0",
     "eslint-config-prettier": "^4.1.0",

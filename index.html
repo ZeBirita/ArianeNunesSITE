@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta name="description" content="Conheça o SPA dos Pés e os tratamentos de bem-estar da Ariane Nunes em Portimão. Um ritual de cuidado personalizado, com agendamento pelo WhatsApp.">
     <meta property="og:type" content="website">
@@ -14,16 +15,12 @@
     <meta property="og:image:alt" content="Ariane Nunes em uma sala acolhedora de tratamentos">
     <meta property="og:locale" content="pt_PT">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/site-layout.css">
     <link rel="stylesheet" href="css/gallery-framing.css">
     <link rel="stylesheet" href="css/agendamento.css">
     <link rel="stylesheet" href="css/tratamento-images.css">
     <link rel="stylesheet" href="css/redesign.css">
-    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700&display=swap" rel="stylesheet">
     <title>Ariane Nunes | SPA dos Pés e Bem-estar em Portimão</title>
 </head>
 
@@ -343,9 +340,15 @@
         <h2 class="heading-2 map__heading-2">Venha conhecer nossa unidade</h2>
 
         <div class="map__frame">
-            <iframe title="Mapa da unidade Ariane Nunes em Portimão"
+            <div class="map__placeholder" data-map-placeholder>
+                <p>Para mostrar o mapa incorporado, autorize os serviços Google nas preferências.</p>
+                <button type="button" data-privacy-open>Alterar preferências</button>
+                <a href="https://www.google.com/maps?cid=5978123714315963522" data-site-link="maps"
+                    target="_blank" rel="noopener noreferrer">Abrir localização no Google Maps</a>
+            </div>
+            <template id="map-template"><iframe title="Mapa da unidade Ariane Nunes em Portimão"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d943.3190772464945!2d-8.535110630355131!3d37.12929916748962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1b29d82a2f5845%3A0x52f68fd83f244c82!2sPsicanalista%20Terapias%20integrativas%20-%20Portim%C3%A3o%20Ariane%20Nunes!5e1!3m2!1spt-PT!2spt!4v1793036958626!5m2!1spt-PT!2spt"
-                allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></template>
         </div>
     </div>
 
@@ -365,6 +368,37 @@
                 </svg>
             </a>
         </nav>
+        <nav class="footer__legal" aria-label="Informações legais">
+            <a href="politica-de-privacidade.html">Privacidade</a>
+            <a href="politica-de-cookies.html">Cookies</a>
+            <a href="termos-e-condicoes.html">Termos e condições</a>
+            <a href="reclamacoes-e-litigios.html">Reclamações e litígios</a>
+            <button type="button" data-privacy-open>Preferências de cookies</button>
+        </nav>
+        <section class="privacy-banner" aria-labelledby="privacy-title" aria-describedby="privacy-description" hidden>
+            <div>
+                <h2 id="privacy-title">Políticas de privacidade</h2>
+                <p id="privacy-description">As fontes Google Fonts e o mapa Google Maps são opcionais e podem tratar
+                    dados e utilizar armazenamento no seu dispositivo. Pode aceitar, rejeitar ou escolher os serviços
+                    e alterar a escolha mais tarde.
+                    <a href="politica-de-cookies.html">Saber mais</a>.</p>
+                <p class="privacy-banner__error" data-privacy-error role="status" hidden></p>
+            </div>
+            <div>
+                <fieldset class="privacy-banner__choices" id="privacy-options" hidden>
+                    <legend>Serviços opcionais</legend>
+                    <label><input type="checkbox" data-privacy-fonts> Google Fonts (tipografia)</label>
+                    <label><input type="checkbox" data-privacy-map-choice> Google Maps (mapa e respetivas fontes)</label>
+                </fieldset>
+                <div class="privacy-banner__actions">
+                    <button type="button" data-privacy-accept>Aceitar</button>
+                    <button type="button" data-privacy-reject>Recusar</button>
+                    <button type="button" data-privacy-manage aria-expanded="false" aria-controls="privacy-options">Gerenciar opções</button>
+                    <button type="button" data-privacy-save hidden>Guardar escolhas</button>
+                </div>
+            </div>
+        </section>
+        <script src="js/privacy-preferences.js" defer></script>
     </footer>
 
     <script src="js/functions.js"></script>

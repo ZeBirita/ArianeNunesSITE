@@ -159,17 +159,6 @@
     }
 }
 
-.header-12 {
-    @extend %general-headings;
-
-    background-image: linear-gradient(rgba(0, 0, 0, 0.301), rgba(0, 0, 0, 0.267)),
-        url(../img/wallhaven-4515o7.jpg);
-
-    &__h2 {
-        @extend %general-headings__h2;
-    }
-}
-
 //HEADING ''TRATAMENTOS'' OF THE MAIN PAGE
 .heading {
     padding: 6rem 0;

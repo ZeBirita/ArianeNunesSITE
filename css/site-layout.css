@@ -534,11 +534,6 @@
         transition-delay: 0ms !important;
         transition-duration: 0.01ms !important;
     }
-
-    [data-aos] {
-        opacity: 1 !important;
-        transform: none !important;
-    }
 }
 
 @media only screen and (max-width: 900px) {

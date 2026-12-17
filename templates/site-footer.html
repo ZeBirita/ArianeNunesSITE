@@ -13,4 +13,35 @@
             </svg>
         </a>
     </nav>
+    <nav class="footer__legal" aria-label="Informações legais">
+        <a href="politica-de-privacidade.html">Privacidade</a>
+        <a href="politica-de-cookies.html">Cookies</a>
+        <a href="termos-e-condicoes.html">Termos e condições</a>
+        <a href="reclamacoes-e-litigios.html">Reclamações e litígios</a>
+        <button type="button" data-privacy-open>Preferências de cookies</button>
+    </nav>
+    <section class="privacy-banner" aria-labelledby="privacy-title" aria-describedby="privacy-description" hidden>
+        <div>
+            <h2 id="privacy-title">Políticas de privacidade</h2>
+            <p id="privacy-description">As fontes Google Fonts e o mapa Google Maps são opcionais e podem tratar
+                dados e utilizar armazenamento no seu dispositivo. Pode aceitar, rejeitar ou escolher os serviços
+                e alterar a escolha mais tarde.
+                <a href="politica-de-cookies.html">Saber mais</a>.</p>
+            <p class="privacy-banner__error" data-privacy-error role="status" hidden></p>
+        </div>
+        <div>
+            <fieldset class="privacy-banner__choices" id="privacy-options" hidden>
+                <legend>Serviços opcionais</legend>
+                <label><input type="checkbox" data-privacy-fonts> Google Fonts (tipografia)</label>
+                <label><input type="checkbox" data-privacy-map-choice> Google Maps (mapa e respetivas fontes)</label>
+            </fieldset>
+            <div class="privacy-banner__actions">
+                <button type="button" data-privacy-accept>Aceitar</button>
+                <button type="button" data-privacy-reject>Recusar</button>
+                <button type="button" data-privacy-manage aria-expanded="false" aria-controls="privacy-options">Gerenciar opções</button>
+                <button type="button" data-privacy-save hidden>Guardar escolhas</button>
+            </div>
+        </div>
+    </section>
+    <script src="js/privacy-preferences.js" defer></script>
 </footer>
