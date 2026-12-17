@@ -28,11 +28,11 @@
     outline-offset: 2px;
 }
 
-.nav__item--4 {
+.nav__item--5 {
     display: none;
 }
 
-.nav__item--4 .nav__link {
+.nav__item--5 .nav__link {
     border: 0;
     background: transparent;
     font: inherit;
@@ -118,9 +118,10 @@
         width: 100%;
     }
 
-    .navbar .nav .nav__item--1,
-    .navbar .nav .nav__item--2,
-    .navbar .nav .nav__item--3 {
+    html .navbar .nav .nav__item--1,
+    html .navbar .nav .nav__item--2,
+    html .navbar .nav .nav__item--3,
+    html .navbar .nav .nav__item--4 {
         grid-column: 1 / -1;
         display: none;
     }
@@ -133,7 +134,8 @@
 
     .navbar.responsive .nav .nav__item--1,
     .navbar.responsive .nav .nav__item--2,
-    .navbar.responsive .nav .nav__item--3 {
+    .navbar.responsive .nav .nav__item--3,
+    .navbar.responsive .nav .nav__item--4 {
         display: block;
     }
 
@@ -143,7 +145,8 @@
 
     .navbar.responsive .nav .nav__item--1 .nav__link,
     .navbar.responsive .nav .nav__item--2 .nav__link,
-    .navbar.responsive .nav .nav__item--3 .nav__link {
+    .navbar.responsive .nav .nav__item--3 .nav__link,
+    .navbar.responsive .nav .nav__item--4 .nav__link {
         display: flex;
         align-items: center;
         justify-content: flex-start;
@@ -152,13 +155,13 @@
         padding-left: 2rem;
     }
 
-    html .navbar .nav .nav__item--4 {
+    html .navbar .nav .nav__item--5 {
         grid-column: 2;
         grid-row: 1;
         display: block;
     }
 
-    .navbar .nav .nav__item--4 .nav__link {
+    .navbar .nav .nav__item--5 .nav__link {
         display: flex;
         align-items: center;
         justify-content: center;
@@ -176,7 +179,7 @@
     }
 
     html .navbar.responsive .nav {
-        grid-template-rows: repeat(4, auto);
+        grid-template-rows: repeat(5, auto);
         align-content: start;
         height: auto;
         min-height: 0;
@@ -198,12 +201,17 @@
     }
 
     .navbar.responsive .nav .nav__item--4 {
+        grid-row: 5;
+    }
+
+    .navbar.responsive .nav .nav__item--5 {
         grid-row: 1;
     }
 
     .navbar.responsive .nav .nav__item--1 .nav__link,
     .navbar.responsive .nav .nav__item--2 .nav__link,
-    .navbar.responsive .nav .nav__item--3 .nav__link {
+    .navbar.responsive .nav .nav__item--3 .nav__link,
+    .navbar.responsive .nav .nav__item--4 .nav__link {
         min-height: 48px;
     }
 

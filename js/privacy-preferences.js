@@ -5,15 +5,13 @@
   const error = document.querySelector('[data-privacy-error]');
   const mapTemplate = document.querySelector('#map-template');
   const mapPlaceholder = document.querySelector('[data-map-placeholder]');
-  const fontChoice = document.querySelector('[data-privacy-fonts]');
   const mapChoice = document.querySelector('[data-privacy-map-choice]');
+  const pageMapChoice = document.querySelector('[data-privacy-map-page]');
+  const pageStatus = document.querySelector('[data-privacy-page-status]');
+  const pageSave = document.querySelector('[data-privacy-save-page]');
   const options = document.querySelector('#privacy-options');
   const manage = document.querySelector('[data-privacy-manage]');
   const save = document.querySelector('[data-privacy-save]');
-  const fontUrls = [
-    'https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i&display=swap',
-    'https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700&display=swap',
-  ];
   let choice = null;
 
   function showError(message) {
@@ -28,19 +26,6 @@
   }
 
   function applyChoice(preferences) {
-    document
-      .querySelectorAll('[data-privacy-font]')
-      .forEach(link => link.remove());
-    if (preferences.fonts) {
-      fontUrls.forEach(url => {
-        const link = document.createElement('link');
-        link.rel = 'stylesheet';
-        link.href = url;
-        link.dataset.privacyFont = 'true';
-        document.head.appendChild(link);
-      });
-    }
-
     if (mapTemplate && mapPlaceholder) {
       const currentMap = document.querySelector('[data-privacy-map]');
       if (currentMap) currentMap.remove();
@@ -53,17 +38,35 @@
     }
   }
 
+  function updatePagePreference(message) {
+    if (!pageMapChoice) return;
+    pageMapChoice.checked = choice !== null && choice.map;
+    if (pageStatus) {
+      if (message) {
+        pageStatus.textContent = message;
+      } else if (choice === null) {
+        pageStatus.textContent =
+          'Ainda não guardou uma preferência para o mapa.';
+      } else if (choice.map) {
+        pageStatus.textContent =
+          'A preferência guardada permite carregar o mapa.';
+      } else {
+        pageStatus.textContent =
+          'A preferência guardada impede o carregamento do mapa.';
+      }
+    }
+  }
+
   try {
     const saved = JSON.parse(localStorage.getItem(key));
     if (
       saved &&
-      typeof saved.fonts === 'boolean' &&
       typeof saved.map === 'boolean' &&
       Number.isFinite(saved.time) &&
       saved.time <= Date.now() &&
       Date.now() - saved.time < lifetime
     ) {
-      choice = { fonts: saved.fonts, map: saved.map };
+      choice = { map: saved.map };
     }
   } catch (storageError) {
     showError(
@@ -76,6 +79,7 @@
   } else {
     applyChoice(choice);
   }
+  updatePagePreference();
 
   function saveChoice(preferences) {
     choice = preferences;
@@ -83,12 +87,20 @@
     try {
       localStorage.setItem(
         key,
-        JSON.stringify({ ...preferences, time: Date.now() })
+        JSON.stringify({ map: preferences.map, time: Date.now() })
+      );
+      updatePagePreference(
+        preferences.map
+          ? 'Preferência guardada: o mapa pode ser carregado.'
+          : 'Preferência guardada: o mapa não será carregado.'
       );
       error.hidden = true;
       banner.hidden = true;
       setOptionsVisible(false);
     } catch (storageError) {
+      updatePagePreference(
+        'Preferência aplicada apenas nesta página; não foi possível guardá-la no navegador.'
+      );
       banner.hidden = false;
       showError(
         'A escolha foi aplicada nesta página, mas não pôde ser guardada. Terá de a repetir noutras páginas.'
@@ -98,21 +110,25 @@
 
   document
     .querySelector('[data-privacy-accept]')
-    .addEventListener('click', () => saveChoice({ fonts: true, map: true }));
+    .addEventListener('click', () => saveChoice({ map: true }));
   document
     .querySelector('[data-privacy-reject]')
-    .addEventListener('click', () => saveChoice({ fonts: false, map: false }));
+    .addEventListener('click', () => saveChoice({ map: false }));
   save.addEventListener('click', () => {
-    saveChoice({ fonts: fontChoice.checked, map: mapChoice.checked });
+    saveChoice({ map: mapChoice.checked });
   });
+  if (pageSave && pageMapChoice) {
+    pageSave.addEventListener('click', () => {
+      saveChoice({ map: pageMapChoice.checked });
+    });
+  }
   manage.addEventListener('click', () => {
     const opening = options.hidden;
     setOptionsVisible(opening);
-    if (opening) fontChoice.focus();
+    if (opening) mapChoice.focus();
   });
   document.querySelectorAll('[data-privacy-open]').forEach(button => {
     button.addEventListener('click', () => {
-      fontChoice.checked = choice !== null && choice.fonts;
       mapChoice.checked = choice !== null && choice.map;
       setOptionsVisible(false);
       banner.hidden = false;

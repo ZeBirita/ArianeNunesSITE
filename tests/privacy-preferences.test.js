@@ -4,14 +4,14 @@ const path = require('node:path');
 const test = require('node:test');
 const vm = require('node:vm');
 
+const root = path.join(__dirname, '..');
 const source = fs.readFileSync(
-  path.join(__dirname, '..', 'js', 'privacy-preferences.js'),
+  path.join(root, 'js', 'privacy-preferences.js'),
   'utf8'
 );
 const key = 'ariane-privacy-choice-v1';
 
 function createPage(saved, storageAvailable = true) {
-  const links = [];
   let map = null;
   let stored = saved || null;
   const element = () => ({
@@ -29,7 +29,6 @@ function createPage(saved, storageAvailable = true) {
   const banner = element();
   const error = element();
   const placeholder = element();
-  const fonts = element();
   const mapChoice = element();
   const options = element();
   const manage = element();
@@ -59,7 +58,6 @@ function createPage(saved, storageAvailable = true) {
     '[data-privacy-error]': error,
     '#map-template': template,
     '[data-map-placeholder]': placeholder,
-    '[data-privacy-fonts]': fonts,
     '[data-privacy-map-choice]': mapChoice,
     '#privacy-options': options,
     '[data-privacy-manage]': manage,
@@ -72,14 +70,9 @@ function createPage(saved, storageAvailable = true) {
       return selector === '[data-privacy-map]' ? map : elements[selector];
     },
     querySelectorAll(selector) {
-      return selector === '[data-privacy-font]' ? [...links] : [open];
+      assert.equal(selector, '[data-privacy-open]');
+      return [open];
     },
-    createElement() {
-      const link = element();
-      link.remove = () => links.splice(links.indexOf(link), 1);
-      return link;
-    },
-    head: { appendChild: link => links.push(link) },
   };
   const localStorage = {
     getItem() {
@@ -101,7 +94,6 @@ function createPage(saved, storageAvailable = true) {
     banner,
     error,
     placeholder,
-    fonts,
     mapChoice,
     options,
     manage,
@@ -109,28 +101,23 @@ function createPage(saved, storageAvailable = true) {
     accept,
     save,
     open,
-    links,
     getMap: () => map,
     getStored: () => JSON.parse(stored),
   };
 }
 
-test('no external resources load before a choice or after rejection', () => {
+test('the optional map does not load before a choice or after rejection', () => {
   const page = createPage();
   assert.equal(page.banner.hidden, false);
-  assert.equal(page.links.length, 0);
   assert.equal(page.getMap(), null);
   page.reject.click();
   assert.equal(page.banner.hidden, true);
-  assert.deepEqual(
-    { fonts: page.getStored().fonts, map: page.getStored().map },
-    { fonts: false, map: false }
-  );
-  assert.equal(page.links.length, 0);
+  assert.equal(page.getStored().map, false);
+  assert.equal('fonts' in page.getStored(), false);
   assert.equal(page.getMap(), null);
 });
 
-test('individual choices persist and can be revoked', () => {
+test('map choice persists and can be managed or revoked', () => {
   const page = createPage();
   assert.equal(page.options.hidden, true);
   assert.equal(page.save.hidden, true);
@@ -138,12 +125,11 @@ test('individual choices persist and can be revoked', () => {
   assert.equal(page.options.hidden, false);
   assert.equal(page.save.hidden, false);
   assert.equal(page.manage['aria-expanded'], 'true');
-  assert.equal(page.links.length, 0);
   assert.equal(page.getMap(), null);
   page.mapChoice.checked = true;
   page.save.click();
-  assert.equal(page.links.length, 0);
   assert.notEqual(page.getMap(), null);
+
   const revisited = createPage(JSON.stringify(page.getStored()));
   assert.equal(revisited.banner.hidden, true);
   assert.notEqual(revisited.getMap(), null);
@@ -153,10 +139,10 @@ test('individual choices persist and can be revoked', () => {
   revisited.manage.click();
   assert.equal(revisited.options.hidden, false);
   revisited.accept.click();
-  assert.equal(revisited.links.length, 2);
+  assert.equal(revisited.getStored().map, true);
   revisited.open.click();
   revisited.reject.click();
-  assert.equal(revisited.links.length, 0);
+  assert.equal(revisited.getStored().map, false);
   assert.equal(revisited.getMap(), null);
   assert.equal(revisited.placeholder.hidden, false);
 });
@@ -164,13 +150,11 @@ test('individual choices persist and can be revoked', () => {
 test('expired choices do not activate external services', () => {
   const page = createPage(
     JSON.stringify({
-      fonts: true,
       map: true,
       time: Date.now() - 181 * 86400000,
     })
   );
   assert.equal(page.banner.hidden, false);
-  assert.equal(page.links.length, 0);
   assert.equal(page.getMap(), null);
 });
 
@@ -181,4 +165,47 @@ test('storage failure is reported without silently remembering consent', () => {
   assert.equal(page.banner.hidden, false);
   assert.equal(page.error.hidden, false);
   assert.match(page.error.textContent, /não pôde ser guardada/);
+});
+
+test('font files are served locally with both font licenses present', () => {
+  const css = fs.readFileSync(path.join(root, 'css', 'redesign.css'), 'utf8');
+  assert.equal(css.includes('fonts.googleapis.com'), false);
+  const sources = [...css.matchAll(/url\("\.\.\/fonts\/([^"]+\.woff2)"\)/g)];
+  assert.equal(sources.length, 10);
+  sources.forEach(([, file]) => {
+    assert.equal(fs.existsSync(path.join(root, 'fonts', file)), true, file);
+  });
+  assert.equal(
+    fs.existsSync(path.join(root, 'fonts', 'JOSEFIN-SANS-OFL.txt')),
+    true
+  );
+  assert.equal(
+    fs.existsSync(path.join(root, 'fonts', 'SOURCE-SANS-PRO-OFL.txt')),
+    true
+  );
+});
+
+test('legal footer links target sections on one shared page', () => {
+  const footer = fs.readFileSync(
+    path.join(root, 'templates', 'site-footer.html'),
+    'utf8'
+  );
+  const page = fs.readFileSync(
+    path.join(root, 'informacoes-legais.html'),
+    'utf8'
+  );
+  const destinations = [
+    'privacidade',
+    'cookies',
+    'termos-e-condicoes',
+    'reclamacoes-e-litigios',
+    'preferencias-de-cookies',
+  ];
+  destinations.forEach(destination => {
+    assert.match(
+      footer,
+      new RegExp(`href="informacoes-legais\\.html#${destination}"`)
+    );
+    assert.match(page, new RegExp(`id="${destination}"`));
+  });
 });

@@ -48,6 +48,14 @@
             </a>
         </li>
         <li class="nav__item nav__item--4">
+            <a class="nav__link" href="sobre-ariane.html" >
+                <svg class="nav__svg" aria-hidden="true">
+                    <use href="img/site-icons.svg#icon-profile"></use>
+                </svg>
+                Sobre Ariane
+            </a>
+        </li>
+        <li class="nav__item nav__item--5">
             <button class="nav__link" id="menu-event" type="button" aria-label="Abrir menu"
                 aria-controls="primary-navigation" aria-expanded="false">
                 <svg class="nav__svg nav__svg--menu" aria-hidden="true">
@@ -108,26 +116,24 @@
             </a>
         </nav>
         <nav class="footer__legal" aria-label="Informações legais">
-            <a href="politica-de-privacidade.html">Privacidade</a>
-            <a href="politica-de-cookies.html">Cookies</a>
-            <a href="termos-e-condicoes.html">Termos e condições</a>
-            <a href="reclamacoes-e-litigios.html">Reclamações e litígios</a>
-            <button type="button" data-privacy-open>Preferências de cookies</button>
+            <a href="informacoes-legais.html#privacidade">Privacidade</a>
+            <a href="informacoes-legais.html#cookies">Cookies</a>
+            <a href="informacoes-legais.html#termos-e-condicoes">Termos e condições</a>
+            <a href="informacoes-legais.html#reclamacoes-e-litigios">Reclamações e litígios</a>
+            <a href="informacoes-legais.html#preferencias-de-cookies">Preferências de cookies</a>
         </nav>
         <section class="privacy-banner" aria-labelledby="privacy-title" aria-describedby="privacy-description" hidden>
             <div>
                 <h2 id="privacy-title">Políticas de privacidade</h2>
-                <p id="privacy-description">As fontes Google Fonts e o mapa Google Maps são opcionais e podem tratar
-                    dados e utilizar armazenamento no seu dispositivo. Pode aceitar, rejeitar ou escolher os serviços
-                    e alterar a escolha mais tarde.
-                    <a href="politica-de-cookies.html">Saber mais</a>.</p>
+                <p id="privacy-description">O mapa Google Maps é opcional e pode tratar dados e utilizar
+                    armazenamento no seu dispositivo. Pode aceitar, recusar ou gerir a escolha e alterá-la mais tarde.
+                    <a href="informacoes-legais.html#cookies">Saber mais</a>.</p>
                 <p class="privacy-banner__error" data-privacy-error role="status" hidden></p>
             </div>
             <div>
                 <fieldset class="privacy-banner__choices" id="privacy-options" hidden>
                     <legend>Serviços opcionais</legend>
-                    <label><input type="checkbox" data-privacy-fonts> Google Fonts (tipografia)</label>
-                    <label><input type="checkbox" data-privacy-map-choice> Google Maps (mapa e respetivas fontes)</label>
+                    <label><input type="checkbox" data-privacy-map-choice> Google Maps</label>
                 </fieldset>
                 <div class="privacy-banner__actions">
                     <button type="button" data-privacy-accept>Aceitar</button>

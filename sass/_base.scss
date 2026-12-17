@@ -62,7 +62,8 @@ html {
 
         .navbar .nav .nav__item--1,
         .nav__item--2,
-        .nav__item--3 {
+        .nav__item--3,
+        .nav__item--4 {
             display: none;
             animation: navResponsiveIconAnimation 1.9s;
             grid-column: 1 / span 2;
@@ -109,7 +110,11 @@ html {
             grid-row: 4 / 5;
         }
 
-        .navbar .nav .nav__item--4 {
+        .navbar.responsive .nav .nav__item--4 {
+            grid-row: 5 / 6;
+        }
+
+        .navbar .nav .nav__item--5 {
             grid-column: 2 / 3;
         }
 

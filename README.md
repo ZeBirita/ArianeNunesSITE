@@ -12,7 +12,7 @@ Site institucional da Ariane Nunes, dedicado à apresentação de tratamentos de
 - **Contato e agendamento pelo WhatsApp:** o formulário coleta nome, e-mail, telefone e mensagem e prepara uma conversa no WhatsApp. Os botões de agendamento dos tratamentos abrem o formulário com uma mensagem inicial preenchida.
 - **Galeria expansível:** o álbum começa em formato compacto e revela uma grade de nove fotos ao ser aberto. Cada foto pode ser ampliada em um lightbox com navegação anterior/próxima; o diálogo pode ser fechado por botão, clique fora ou tecla `Esc`. O álbum informa seu estado com atributos ARIA, mantém o foco do teclado e as imagens usam carregamento sob demanda.
 - **Informações da clínica:** endereço em Portimão, mapa incorporado do Google Maps e links para WhatsApp e Instagram.
-- **Privacidade:** páginas legais ligadas no rodapé e escolha para carregar Google Fonts e o mapa Google Maps. A preferência pode ser alterada no rodapé e é guardada no navegador por 180 dias. Os textos legais e as condições comerciais devem ser revistos por profissional jurídico em Portugal antes da publicação.
+- **Privacidade:** uma página de informações legais com privacidade, cookies, termos, reclamações e preferências, ligada por âncoras no rodapé e no sumário. As fontes tipográficas são servidas localmente; a preferência do mapa pode ser alterada na página e é guardada no navegador por 180 dias. Os textos legais e as condições comerciais devem ser revistos por profissional jurídico em Portugal antes da publicação.
 - **Navegação responsiva:** menu adaptado para celular e navegação fixa. Os nomes dos tratamentos permanecem visíveis nos cards, sem depender de hover ou alternância automática.
 - **Acessibilidade:** navegação por teclado com botão de menu nomeado e estado ARIA, atalho para o conteúdo principal, campos de formulário associados a rótulos, landmarks e foco visível.
 - **Animações e acessibilidade:** microinterações CSS discretas respeitam a preferência por movimento reduzido.
@@ -52,7 +52,7 @@ A galeria expande na própria página por meio de uma transição de grade e res
 - **HTML5** para páginas estáticas multipágina.
 - **CSS3 e Sass/SCSS** para layout, temas, breakpoints e animações.
 - **JavaScript sem framework** para menu, galeria/lightbox e envio do formulário ao WhatsApp.
-- **Google Fonts** para tipografia e **Google Maps Embed** para localização.
+- **Fontes Josefin Sans e Source Sans Pro** hospedadas localmente, com licenças SIL Open Font License incluídas, e **Google Maps Embed** para localização.
 - **Sprite SVG** local reduzido (`img/site-icons.svg`) para os ícones usados pelo site.
 - **Node.js/npm** para gerar as páginas estáticas, compilar SCSS, aplicar autoprefixer e executar ESLint.
 
@@ -64,6 +64,7 @@ Não há framework de interface, Tailwind, bundler, roteador de aplicação ou c
 .
 ├── index.html                    # Página inicial, galeria, agendamento e mapa
 ├── tratamentos.html              # Catálogo dos tratamentos
+├── sobre-ariane.html             # Perfil, percurso e tratamentos de Ariane
 ├── fale-conosco.html             # Formulário de contato
 ├── *.html                        # Páginas individuais dos tratamentos
 ├── data/
@@ -143,6 +144,7 @@ Para publicar pelo GitHub Pages, configure a fonte de publicação nas configura
 
 - **Tratamentos, descrições, imagens e contatos:** edite `data/site-content.json` e execute `npm run generate:site`. As páginas individuais e o catálogo são arquivos estáticos gerados; evite editar esses arquivos diretamente.
 - **Navegação compartilhada:** edite `templates/site-nav.html` e execute `npm run generate:site`.
+- **Perfil de Ariane:** edite `sobre-ariane.html`; o gerador sincroniza a navegação, o rodapé e os cartões de tratamentos.
 - **Conteúdo específico da página inicial e da galeria:** `index.html`.
 - **Galeria:** atualize as imagens `img/gallery-*.jpg` e a marcação em `index.html`. Se alterar a quantidade de fotos, atualize também o contador exibido no card.
 - **Fotos dos tratamentos:** arquivos em `img/` referenciados por `data/site-content.json` e em `sass/_features.scss`.
@@ -151,4 +153,4 @@ Para publicar pelo GitHub Pages, configure a fonte de publicação nas configura
 - **Agendamento pré-preenchido:** os links gerados passam o nome do tratamento pela query string; a lista de nomes aceitos vem da mesma fonte de dados.
 - **Localização:** atualize o iframe do mapa em `index.html`; o endereço textual fica em `data/site-content.json`.
 
-As fontes e o mapa são carregados de serviços externos apenas após autorização; sua disponibilidade depende de conexão à internet. O formulário prepara os dados preenchidos para envio por WhatsApp ou SMS e não armazena as informações no site. Para alterar a informação das páginas legais, edite os quatro arquivos HTML legais na raiz; o gerador atualiza sua navegação e rodapé a partir dos modelos compartilhados.
+O mapa é carregado de um serviço externo apenas após autorização; sua disponibilidade depende de conexão à internet. O formulário prepara os dados preenchidos para envio por WhatsApp ou SMS e não armazena as informações no site. Edite `informacoes-legais.html` para atualizar os textos legais; o gerador aplica a navegação e o rodapé compartilhados.

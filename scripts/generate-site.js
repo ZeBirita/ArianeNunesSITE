@@ -7,13 +7,18 @@ const write = (file, content) => fs.writeFileSync(path.join(root, file), content
 const content = JSON.parse(read('data/site-content.json'));
 const navigationTemplate = read('templates/site-nav.html');
 const footerTemplate = read('templates/site-footer.html');
-const iconNames = ['home', 'lab', 'clipboard', 'menu', 'whatsapp', 'location', 'instagram'];
-const legalPages = [
-  'politica-de-privacidade.html',
-  'politica-de-cookies.html',
-  'termos-e-condicoes.html',
-  'reclamacoes-e-litigios.html',
+const iconNames = [
+  'home',
+  'lab',
+  'clipboard',
+  'profile',
+  'menu',
+  'whatsapp',
+  'location',
+  'instagram',
 ];
+const legalPage = 'informacoes-legais.html';
+const aboutPage = 'sobre-ariane.html';
 
 if (!Array.isArray(content.treatments) || content.treatments.length !== 12) {
   throw new Error('Expected exactly 12 treatment entries in data/site-content.json.');
@@ -33,6 +38,7 @@ function renderNavigation(activePage) {
     homeCurrent: activePage === 'home' ? 'aria-current="page"' : '',
     treatmentsCurrent: activePage === 'treatments' ? 'aria-current="page"' : '',
     contactCurrent: activePage === 'contact' ? 'aria-current="page"' : '',
+    aboutCurrent: activePage === 'about' ? 'aria-current="page"' : '',
     logoWidth: content.assets['img/ArianeLOGOsemfundo.png'].width,
     logoHeight: content.assets['img/ArianeLOGOsemfundo.png'].height,
   };
@@ -129,6 +135,14 @@ function renderCatalogCard(treatment) {
             </div>
             <a href="${treatment.page}" class="btn-link services__btn">Saiba Mais</a>
         </div>`;
+}
+
+function renderAboutTreatment(treatment) {
+  return `                <a class="about-treatment" href="${treatment.page}">
+                    <h3>${treatment.title}</h3>
+                    <p>${treatment.summaryHtml}</p>
+                    <span>Conhecer tratamento <span aria-hidden="true">→</span></span>
+                </a>`;
 }
 
 function renderTreatmentPage(treatment) {
@@ -243,6 +257,23 @@ function generateRootPages() {
     'fale-conosco.html',
   );
   write('fale-conosco.html', addImageDimensions(updateContactLinks(contact)));
+
+  let about = replaceFooter(
+    replaceNavigation(read(aboutPage), 'about', aboutPage),
+    aboutPage
+  );
+  const aboutTreatmentsMarker = /<!-- ABOUT_TREATMENTS_START -->[\s\S]*?<!-- ABOUT_TREATMENTS_END -->/;
+  if (!aboutTreatmentsMarker.test(about)) {
+    throw new Error(`Treatment list markers are missing in ${aboutPage}.`);
+  }
+  const aboutTreatmentCards = orderedTreatments
+    .map(renderAboutTreatment)
+    .join('\n\n');
+  about = about.replace(
+    aboutTreatmentsMarker,
+    `<!-- ABOUT_TREATMENTS_START -->\n${aboutTreatmentCards}\n        <!-- ABOUT_TREATMENTS_END -->`
+  );
+  write(aboutPage, updateContactLinks(about));
 }
 
 function addImageDimensions(html) {
@@ -268,10 +299,11 @@ function generateTreatmentPages() {
 }
 
 function updateLegalPages() {
-  legalPages.forEach(file => {
-    const html = replaceFooter(replaceNavigation(read(file), '', file), file);
-    write(file, addImageDimensions(updateContactLinks(html)));
-  });
+  const html = replaceFooter(
+    replaceNavigation(read(legalPage), '', legalPage),
+    legalPage,
+  );
+  write(legalPage, addImageDimensions(updateContactLinks(html)));
 }
 
 function generateRuntimeData() {
