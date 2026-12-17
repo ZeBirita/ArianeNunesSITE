@@ -22,17 +22,20 @@
 }
 
 .agendamento__contact--instagram,
+.agendamento__contact--map,
 .agendamento__contact--whatsapp {
     color: inherit;
     text-decoration: none;
 }
 
 .agendamento__contact--instagram:hover .agendamento__info--h4,
+.agendamento__contact--map:hover .agendamento__info--h4,
 .agendamento__contact--whatsapp:hover .agendamento__info--h4 {
     text-decoration: underline;
 }
 
 .agendamento__contact--instagram:focus-visible,
+.agendamento__contact--map:focus-visible,
 .agendamento__contact--whatsapp:focus-visible {
     outline: 2px solid white;
     outline-offset: 3px;

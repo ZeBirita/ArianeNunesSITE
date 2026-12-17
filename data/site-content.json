@@ -4,6 +4,7 @@
     "whatsappDisplay": "+ 351 910 526 079",
     "whatsappUrl": "https://wa.me/351910526079",
     "whatsappContactMessage": "Olá! Estou vindo do site e gostaria de saber mais sobre os tratamentos.",
+    "mapsUrl": "https://www.google.com/maps?cid=5978123714315963522",
     "address": "Rua Sidonio Pais, Ed. São Francisco, Loja A, R/C",
     "instagramUrl": "https://www.instagram.com/ariane.aestetica/",
     "instagramHandle": "@ariane.aestetica"
@@ -287,6 +288,26 @@
       "detailImageAlt": "SPA dos pés",
       "headerClass": "header-11",
       "bodyClasses": [],
+      "ritualTitle": "Uma sequência de cuidado, no seu tempo",
+      "ritualIntro": "Uma experiência acolhedora para cuidar dos pés e desacelerar. O atendimento é combinado individualmente; nem todas as etapas precisam fazer parte da sessão.",
+      "ritualSteps": [
+        {
+          "title": "Acolher e higienizar",
+          "description": "A sessão pode começar com a higienização cuidadosa dos pés e uma conversa sobre conforto, sensibilidades e preferências."
+        },
+        {
+          "title": "Imersão tranquila",
+          "description": "Uma imersão breve pode preparar os pés para o cuidado, de acordo com o protocolo combinado."
+        },
+        {
+          "title": "Esfoliar e hidratar",
+          "description": "Quando incluídas, a esfoliação suave e a hidratação são escolhidas considerando as condições e a sensibilidade da pele."
+        },
+        {
+          "title": "Finalizar com leveza",
+          "description": "A massagem leve pode encerrar o ritual, com os gestos ajustados ao conforto de cada pessoa."
+        }
+      ],
       "summaryHtml": "Ritual de cuidado dos pés que pode incluir higienização, imersão, esfoliação e hidratação,\n                    conforme o protocolo combinado e as necessidades da pessoa.",
       "sections": [
         {

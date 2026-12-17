@@ -13,6 +13,15 @@ if (!Array.isArray(content.treatments) || content.treatments.length !== 12) {
   throw new Error('Expected exactly 12 treatment entries in data/site-content.json.');
 }
 
+const spaTreatment = content.treatments.find(({ slug }) => slug === 'spa-dos-pes');
+if (!spaTreatment) {
+  throw new Error('SPA dos Pés treatment is missing from data/site-content.json.');
+}
+const orderedTreatments = [
+  spaTreatment,
+  ...content.treatments.filter((treatment) => treatment !== spaTreatment),
+];
+
 function renderNavigation(activePage) {
   const activeAttributes = {
     homeCurrent: activePage === 'home' ? 'aria-current="page"' : '',
@@ -54,10 +63,14 @@ function updateContactLinks(html) {
   if (!content.contact.whatsappContactMessage) {
     throw new Error('WhatsApp contact message is missing from data/site-content.json.');
   }
+  if (!content.contact.mapsUrl) {
+    throw new Error('Google Maps URL is missing from data/site-content.json.');
+  }
   const whatsappContactUrl = new URL(content.contact.whatsappUrl);
   whatsappContactUrl.searchParams.set('text', content.contact.whatsappContactMessage);
   const links = {
     instagram: content.contact.instagramUrl,
+    maps: content.contact.mapsUrl,
     whatsapp: content.contact.whatsappUrl,
     'whatsapp-contact': whatsappContactUrl.toString(),
   };
@@ -88,7 +101,8 @@ function updateContactValues(html) {
 }
 
 function renderFeature(treatment, index) {
-  return `        <a class="feature" href="${treatment.page}">
+  const featureClass = treatment.slug === 'spa-dos-pes' ? 'feature feature--spa' : 'feature';
+  return `        <a class="${featureClass}" href="${treatment.page}">
             <div class="feature__img feature__img--${index + 1}">
                 <div class="feature__img--caption">${treatment.title}</div>
             </div>
@@ -97,7 +111,10 @@ function renderFeature(treatment, index) {
 
 function renderCatalogCard(treatment) {
   const { width, height } = content.assets[treatment.image];
-  return `        <div data-aos="fade-right" class="services__servicos">
+  const cardClass = treatment.slug === 'spa-dos-pes'
+    ? 'services__servicos services__servicos--spa'
+    : 'services__servicos';
+  return `        <div class="${cardClass}">
             <img src="${treatment.image}" alt="${treatment.imageAlt}" class="services__img"
                 width="${width}" height="${height}" loading="lazy" decoding="async">
             <div class="services__text">
@@ -111,6 +128,25 @@ function renderCatalogCard(treatment) {
 function renderTreatmentPage(treatment) {
   const classes = ['container-3', 'treatment-page', ...treatment.bodyClasses].join(' ');
   const { width, height } = content.assets[treatment.image];
+  const spaNarrative = treatment.ritualSteps
+    ? `        <section class="spa-ritual" aria-labelledby="spa-ritual-title">
+            <div class="spa-ritual__intro">
+                <p class="eyebrow">UM RITUAL DE BEM-ESTAR</p>
+                <h2 id="spa-ritual-title">${treatment.ritualTitle}</h2>
+                <p>${treatment.ritualIntro}</p>
+                <a class="btn spa-ritual__cta" href="fale-conosco.html?tratamento=${encodeURIComponent(treatment.title)}">Agendar pelo WhatsApp</a>
+            </div>
+            <ol class="spa-ritual__steps">
+${treatment.ritualSteps.map(({ title, description }, index) => `                <li class="spa-ritual__step">
+                    <span class="spa-ritual__number">${String(index + 1).padStart(2, '0')}</span>
+                    <h3>${title}</h3>
+                    <p>${description}</p>
+                </li>`).join('\n')}
+            </ol>
+            <p class="spa-ritual__note">As etapas e os produtos dependem do protocolo combinado e podem ser ajustados ao seu conforto.</p>
+        </section>
+`
+    : '';
   const sections = treatment.sections.map(({ className, html }) => (
     `            <div class="${className}">\n                ${html}\n            </div>`
   )).join('\n\n');
@@ -126,10 +162,11 @@ function renderTreatmentPage(treatment) {
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/site-layout.css">
     <link rel="stylesheet" href="css/tratamento-images.css">
-    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i|Nunito:300,300i" rel="stylesheet">
+    <link rel="stylesheet" href="css/redesign.css">
+    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700&display=swap" rel="stylesheet">
-    <link rel="shortcut icon" href="#" type="image/png">
-    <title>${treatment.title}</title>
+    <meta name="description" content="${treatment.summaryHtml.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim()}">
+    <title>${treatment.title} | Ariane Nunes</title>
 </head>
 <body>
     <!-- SITE_NAV_START -->
@@ -139,6 +176,7 @@ ${renderNavigation('treatments').trimEnd().split('\n').map((line) => `    ${line
         <header class="${treatment.headerClass}">
             <h1 class="heading-2 ${treatment.headerClass}__h2">${treatment.title}</h1>
         </header>
+${spaNarrative}
         <section class="tratamentos" aria-label="Informações sobre ${treatment.title}">
             <div class="tratamentos__description">
                 <div class="tratamentos__visual">
@@ -174,11 +212,16 @@ function createIconSprite() {
 
 function generateRootPages() {
   let home = replaceFooter(replaceNavigation(read('index.html'), 'home', 'index.html'), 'index.html');
-  const featureMarker = /(<div data-aos="fade-right" data-aos-duration="1000" class="features">)[\s\S]*?(<a href="tratamentos\.html" class="btn-link features__btn">)/;
+  const featureMarker = /(<div class="features">)[\s\S]*?(<a href="tratamentos\.html" class="btn-link features__btn">)/;
   if (!featureMarker.test(home)) {
     throw new Error('Could not locate the treatment feature list in index.html.');
   }
-  home = home.replace(featureMarker, `$1\n${content.treatments.map(renderFeature).join('\n\n')}\n\n        $2`);
+  home = home.replace(
+    featureMarker,
+    `$1\n${orderedTreatments.map((treatment) => (
+      renderFeature(treatment, content.treatments.indexOf(treatment))
+    )).join('\n\n')}\n\n        $2`,
+  );
   write('index.html', addImageDimensions(updateContactValues(home)));
 
   let treatments = replaceFooter(
@@ -189,7 +232,7 @@ function generateRootPages() {
   if (!catalogMarker.test(treatments)) {
     throw new Error('Could not locate the services section in tratamentos.html.');
   }
-  treatments = treatments.replace(catalogMarker, `$1\n${content.treatments.map(renderCatalogCard).join('\n\n')}\n    $2`);
+  treatments = treatments.replace(catalogMarker, `$1\n${orderedTreatments.map(renderCatalogCard).join('\n\n')}\n    $2`);
   write('tratamentos.html', addImageDimensions(updateContactLinks(treatments)));
 
   const contact = replaceFooter(

@@ -7,11 +7,11 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/site-layout.css">
+    <link rel="stylesheet" href="css/redesign.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i|Nunito:300,300i" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700&display=swap" rel="stylesheet">
-    <link rel="shortcut icon" href="#" type="image/png">
     <title>Fale Conosco</title>
 </head>
 
@@ -82,7 +82,14 @@
             <label class="paragraph" for="contact-message">Mensagem</label>
             <textarea id="contact-message" name="mensagem" cols="5" rows="5" required></textarea>
 
-            <input type="submit" value="Enviar" class="btn contato__formulario--btn">
+            <div class="contact-actions">
+                <button class="btn contato__formulario--btn" type="submit" name="channel" value="whatsapp">
+                    Enviar para WhatsApp
+                </button>
+                <button class="btn contato__formulario--btn contact-actions__sms" type="submit" name="channel" value="sms">
+                    Enviar por SMS
+                </button>
+            </div>
         </form>
 
     </div>

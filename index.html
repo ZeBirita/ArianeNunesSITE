@@ -5,28 +5,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <meta name="description" content="Descubra os tratamentos de estética e bem-estar da Ariane Nunes em Portimão. Atendimento personalizado para relaxar e cuidar de si. Agende já!">
+    <meta name="description" content="Conheça o SPA dos Pés e os tratamentos de bem-estar da Ariane Nunes em Portimão. Um ritual de cuidado personalizado, com agendamento pelo WhatsApp.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://arianenunes.com/">
-    <meta property="og:title" content="Ariane Nunes | Estética e Bem-estar em Portimão">
-    <meta property="og:description" content="Descubra os tratamentos de estética e bem-estar da Ariane Nunes em Portimão. Atendimento personalizado para relaxar e cuidar de si. Agende já!">
+    <meta property="og:title" content="Ariane Nunes | SPA dos Pés e Bem-estar em Portimão">
+    <meta property="og:description" content="Conheça o SPA dos Pés e os tratamentos de bem-estar da Ariane Nunes em Portimão. Um ritual de cuidado personalizado, com agendamento pelo WhatsApp.">
     <meta property="og:image" content="https://arianenunes.com/img/arianespa1.jpg">
     <meta property="og:image:alt" content="Ariane Nunes em uma sala acolhedora de tratamentos">
     <meta property="og:locale" content="pt_PT">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="preconnect" href="https://unpkg.com">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/site-layout.css">
     <link rel="stylesheet" href="css/gallery-framing.css">
     <link rel="stylesheet" href="css/agendamento.css">
     <link rel="stylesheet" href="css/tratamento-images.css">
-    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i|Nunito:300,300i" rel="stylesheet">
+    <link rel="stylesheet" href="css/redesign.css">
+    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700&display=swap" rel="stylesheet">
-    <link rel="shortcut icon" href="#" type="image/png">
-    <title>Clínica de Estética</title>
+    <title>Ariane Nunes | SPA dos Pés e Bem-estar em Portimão</title>
 </head>
 
 <body>
@@ -79,28 +77,53 @@
 
     <main class="container" id="main-content">
     <header class="capa">
-        <h1 class="heading-1 capa__h1">Perfil Prime <span class="span-red">Estética</span></h1>
-        <h2 class="heading-2 capa__h2">O melhor tratamento da sua vida</h2>
-
-        <a class="capa__btn btn" href="tratamentos.html">Veja nossos tratamentos</a>
+        <div class="capa__copy">
+            <p class="eyebrow">ARIANE NUNES <span aria-hidden="true">·</span> PORTIMÃO</p>
+            <h1 class="heading-1 capa__h1">Uma pausa para cuidar de si, dos pés para o corpo.</h1>
+            <p class="capa__intro">Descubra o SPA dos Pés: um ritual de cuidado e conforto, pensado ao seu ritmo.</p>
+            <div class="capa__actions">
+                <a class="btn capa__btn" href="fale-conosco.html?tratamento=SPA%20dos%20P%C3%A9s">Agendar pelo WhatsApp</a>
+                <a class="capa__secondary" href="spa-dos-pes.html">Conhecer o ritual <span aria-hidden="true">→</span></a>
+            </div>
+        </div>
+        <figure class="capa__visual">
+            <img src="img/spapes.jpg" alt="Pés em uma imersão relaxante com pétalas de rosa"
+                fetchpriority="high" width="640" height="480">
+            <figcaption>Um momento de cuidado, sem pressa.</figcaption>
+        </figure>
     </header>
 
-    <section class="popup">
-        <div class="popup__content">
-            <h2 class="popup__heading">Estamos Com Promoções</h2>
-            <span class="descontos">20% OFF</span>
-            <a class="btn-link popup__content--btn" href="#">Clique Aqui e Saiba Mais !!!</a>
-            </p>
-            <span class="close-btn popup__content--close">&times;</span>
+    <section class="spa-preview" aria-labelledby="spa-preview-title">
+        <div class="spa-preview__image">
+            <img src="img/massagempes.jpg" alt="Massagem relaxante nos pés durante um momento de cuidado"
+                loading="lazy" decoding="async" width="678" height="452">
+        </div>
+        <div class="spa-preview__content">
+            <p class="eyebrow">O RITUAL</p>
+            <h2 id="spa-preview-title">Pequenos gestos. Uma pausa inteira.</h2>
+            <p>O protocolo pode combinar higienização, imersão, esfoliação suave, hidratação e massagem leve.
+                As etapas são conversadas e adaptadas ao conforto e às condições da pele.</p>
+            <ol class="spa-preview__steps">
+                <li><span>01</span> Acolher</li>
+                <li><span>02</span> Cuidar</li>
+                <li><span>03</span> Relaxar</li>
+            </ol>
+            <a class="text-link" href="spa-dos-pes.html">Descubra o SPA dos Pés <span aria-hidden="true">→</span></a>
         </div>
     </section>
 
     <div class="heading">
         <h2 class="heading-2">Tratamentos</h2>
-        <p class="heading__p">Veja nossos tratamentos para sua saúde e bem-estar</p>
+        <p class="heading__p">Descubra os tratamentos e cuidados disponíveis.</p>
     </div>
 
-    <div data-aos="fade-right" data-aos-duration="1000" class="features">
+    <div class="features">
+        <a class="feature feature--spa" href="spa-dos-pes.html">
+            <div class="feature__img feature__img--8">
+                <div class="feature__img--caption">SPA dos Pés</div>
+            </div>
+        </a>
+
         <a class="feature" href="reike.html">
             <div class="feature__img feature__img--1">
                 <div class="feature__img--caption">REIKE</div>
@@ -140,12 +163,6 @@
         <a class="feature" href="massagem-relaxante-vela-pes.html">
             <div class="feature__img feature__img--7">
                 <div class="feature__img--caption">Massagem Relaxante com Vela nos Pés</div>
-            </div>
-        </a>
-
-        <a class="feature" href="spa-dos-pes.html">
-            <div class="feature__img feature__img--8">
-                <div class="feature__img--caption">SPA dos Pés</div>
             </div>
         </a>
 
@@ -290,12 +307,17 @@
                     </svg>
                     <h4 class="agendamento__info--h4">WhatsApp: <span data-site-value="whatsappDisplay">+ 351 910 526 079</span></h4>
                 </a>
-                <div class="agendamento__contact">
+                <a class="agendamento__contact agendamento__contact--map" href="https://www.google.com/maps?cid=5978123714315963522"
+                    data-site-link="maps" target="_blank" rel="noopener noreferrer"
+                    aria-label="Abrir o endereço da unidade no Google Maps">
                     <svg class="agendamento__info--icons" aria-hidden="true">
                         <use xlink:href="img/site-icons.svg#icon-location"></use>
                     </svg>
-                    <h4 class="agendamento__info--h4"><span data-site-value="address">Rua Sidonio Pais, Ed. São Francisco, Loja A, R/C</span></h4>
-                </div>
+                    <h4 class="agendamento__info--h4">
+                        <span data-site-value="address">Rua Sidonio Pais, Ed. São Francisco, Loja A, R/C</span>
+                        <span class="agendamento__map-link">Abrir localização no Google Maps &rarr;</span>
+                    </h4>
+                </a>
                 <a class="agendamento__contact agendamento__contact--instagram"
                     href="https://www.instagram.com/ariane.aestetica/" data-site-link="instagram" target="_blank"
                     rel="noopener noreferrer" aria-label="Instagram de Ariane Nunes">
@@ -320,10 +342,11 @@
     <div class="map">
         <h2 class="heading-2 map__heading-2">Venha conhecer nossa unidade</h2>
 
-        <iframe title="Mapa da unidade Ariane Nunes em Portimão"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d943.3190772464945!2d-8.535110630355131!3d37.12929916748962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1b29d82a2f5845%3A0x52f68fd83f244c82!2sPsicanalista%20Terapias%20integrativas%20-%20Portim%C3%A3o%20Ariane%20Nunes!5e1!3m2!1spt-PT!2spt!4v1793036958626!5m2!1spt-PT!2spt"
-            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <div class="map__frame">
+            <iframe title="Mapa da unidade Ariane Nunes em Portimão"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d943.3190772464945!2d-8.535110630355131!3d37.12929916748962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1b29d82a2f5845%3A0x52f68fd83f244c82!2sPsicanalista%20Terapias%20integrativas%20-%20Portim%C3%A3o%20Ariane%20Nunes!5e1!3m2!1spt-PT!2spt!4v1793036958626!5m2!1spt-PT!2spt"
+                allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
     </div>
 
     </main>
@@ -346,11 +369,6 @@
 
     <script src="js/functions.js"></script>
     <script src="js/gallery.js"></script>
-    <!-- <script src="js/popup.js"></script> -->
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-    <script>
-        AOS.init();
-    </script>
 </body>
 
 </html>
